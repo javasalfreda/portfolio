@@ -1,91 +1,101 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact - Portfolio Javas Alfreda</title>
+    <title>Contact | Javas Alfreda</title>
+    <meta name="description" content="Get in touch with Javas Alfreda about data projects, roles, speaking or mentoring.">
+    <meta name="theme-color" content="#F2F5F4">
+    <link rel="canonical" href="https://javasalfreda.github.io/portfolio/contact.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Contact | Javas Alfreda">
+    <meta property="og:description" content="Get in touch with Javas Alfreda about data projects, roles, speaking or mentoring.">
+    <meta property="og:url" content="https://javasalfreda.github.io/portfolio/contact.html">
+    <meta property="og:image" content="https://javasalfreda.github.io/portfolio/images/foto-profil.jpg">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="preload" href="fonts/plus-jakarta-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/plus-jakarta-sans-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
 </head>
 <body>
-    <header>
-        <nav>
-            <div class="logo">
-                <a href="index.html">Javas Alfreda</a>
-            </div>
-            <button class="burger-menu" id="burgerMenu" aria-label="Toggle navigation" aria-expanded="false">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </button>
-            <ul id="mainNav">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About Me</a></li>
-                <li><a href="projects.html">Projects</a></li>
-                <li><a href="other_activities.html">Other Activities</a></li>
-                <li><a href="contact.html" class="active">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+    <nav class="nav container" aria-label="Main">
+        <a class="brand" href="index.html"><svg class="brand-mark" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><line x1="5" y1="5" x2="21" y2="5"/><line x1="5" y1="21" x2="21" y2="21"/><line x1="5" y1="5" x2="5" y2="21"/><line x1="21" y1="5" x2="21" y2="21"/><line x1="5" y1="5" x2="21" y2="21"/><line x1="21" y1="5" x2="5" y2="21"/><circle cx="5" cy="5" r="3.3"/><circle cx="21" cy="5" r="3.3" class="is-key"/><circle cx="5" cy="21" r="3.3"/><circle cx="21" cy="21" r="3.3"/></svg><span>Javas Alfreda</span></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+            <span class="nav-toggle-bars" aria-hidden="true"></span><span class="nav-toggle-label">Menu</span>
+        </button>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="other_activities.html">Other activities</a></li>
+            <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+<main id="main">
+    <div class="container">
+        <header class="page-head">
+            <h1>Contact</h1>
+            <p>Questions about a project, a role, a speaking invitation or mentoring? Send a message and I&rsquo;ll reply by email.</p>
+        </header>
 
-    <main class="container">
-        <section id="contact-form-section">
-            <h1>Contact Me</h1>
-            <p>If you're interested in discussing potential collaborations, projects, or simply exchanging ideas, feel free to contact me through the form below or via the available contact information.</p>
-
-            <form action="https://formspree.io/f/movwqvnz" method="POST" class="contact-form">
-                <label for="name">Name:</label>
-                <input type="text" id="name" name="name" required>
-
-                <label for="email">Email:</label>
-                <input type="email" id="email" name="email" required>
-
-                <label for="subject">Subject:</label>
-                <input type="text" id="subject" name="subject" required>
-
-                <label for="message">Message:</label>
-                <textarea id="message" name="message" rows="6" required></textarea>
-
-                <button type="submit" class="cta-button">Sent</button>
-            </form>
-        </section>
-
-        <section id="social-links">
-            <h2>Connect With Me</h2>
-            <div class="social-icons">
-                <a href="https://www.linkedin.com/in/javasalfredabyp/" target="_blank" title="LinkedIn">
-                    <img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png" alt="LinkedIn" style="width:40px; height:40px;">
-                </a>
-                <a href="https://github.com/javasalfreda/" target="_blank" title="GitHub">
-                     <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="GitHub" style="width:40px; height:40px;">
-                </a>
+        <div class="contact-grid">
+            <form class="form" action="https://formspree.io/f/movwqvnz" method="POST">
+                <h2>Send a message</h2>
+                <div class="field-row">
+                    <div class="field">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" autocomplete="name" required>
+                    </div>
+                    <div class="field">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" autocomplete="email" required>
+                    </div>
                 </div>
-        </section>
-    </main>
+                <div class="field">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject" required>
+                </div>
+                <div class="field">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="6" required></textarea>
+                </div>
+                <div class="honeypot" aria-hidden="true">
+                    <label for="gotcha">Leave this field empty</label>
+                    <input type="text" id="gotcha" name="_gotcha" tabindex="-1" autocomplete="off">
+                </div>
+                <button class="btn btn-primary btn-block" type="submit">Send message</button>
+                <p class="form-note">Your message is delivered to my inbox through Formspree. I only use your name and email to reply to you.</p>
+            </form>
 
-    <footer>
-        <p>&copy; <span id="currentYear"></span> Javas Alfreda Belva Yoga Pratama. All Rights Reserved.</p>
-         <p>
-            <a href="https://wa.me/6285878513900" target="_blank">WhatsApp</a> |
-            <a href="mailto:javasalfreda@gmail.com" target="_blank">Email</a> |
-            <a href="https://www.linkedin.com/in/javasalfredabyp/" target="_blank">LinkedIn</a> |
-            <a href="https://www.instagram.com/javasalfreda_byp/" target="_blank">Instagram</a> |
-            <a href="https://github.com/javasalfreda/" target="_blank">GitHub</a>
-        </p>
-    </footer>
-    <script>
-        document.getElementById("currentYear").textContent = new Date().getFullYear();
-    </script>
-    <script>
-        // JavaScript untuk Burger Menu (sama seperti di index.html)
-        const burgerMenu = document.getElementById('burgerMenu');
-        const mainNav = document.getElementById('mainNav');
+            <div class="channels">
+                <h2>Other ways to reach me</h2>
+                <ul>
+                    <li><a href="mailto:javasalfreda@gmail.com"><span class="ch-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m4 7 8 6 8-6"/></svg></span><span><span class="ch-label">Email</span><span class="ch-sub">Best for detailed questions</span></span></a></li>
+                    <li><a href="https://www.linkedin.com/in/javasalfredabyp/" target="_blank" rel="noopener"><span class="ch-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2.2"/><path d="M5.8 16.2c.7-1.5 1.9-2.2 3.2-2.2s2.5.7 3.2 2.2M14.5 10h4M14.5 13.5h3"/></svg></span><span><span class="ch-label">LinkedIn</span><span class="ch-sub">Work history and professional updates</span></span></a></li>
+                    <li><a href="https://wa.me/6285878513900" target="_blank" rel="noopener"><span class="ch-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.3 7.6L3.5 20.5l1.4-4.6A8.5 8.5 0 1 1 20.5 11.5z"/></svg></span><span><span class="ch-label">WhatsApp</span><span class="ch-sub">Mentoring bookings and quick questions</span></span></a></li>
+                    <li><a href="https://github.com/javasalfreda/" target="_blank" rel="noopener"><span class="ch-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg></span><span><span class="ch-label">GitHub</span><span class="ch-sub">Code and side projects</span></span></a></li>
+                    <li><a href="https://www.instagram.com/javasalfreda_byp/" target="_blank" rel="noopener"><span class="ch-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="6.5" width="18" height="13.5" rx="3"/><circle cx="12" cy="13.2" r="3.6"/><path d="M8.5 6.5 10 4h4l1.5 2.5"/></svg></span><span><span class="ch-label">Instagram</span><span class="ch-sub">Community work and everyday life</span></span></a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</main>
 
-        burgerMenu.addEventListener('click', () => {
-            mainNav.classList.toggle('active');
-            burgerMenu.classList.toggle('active');
-            const isExpanded = mainNav.classList.contains('active');
-            burgerMenu.setAttribute('aria-expanded', isExpanded);
-        });
-    </script>
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <p>&copy; <span data-year>2026</span> Javas Alfreda Belva Yoga Pratama</p>
+        <ul class="footer-links" aria-label="Elsewhere">
+            <li><a href="mailto:javasalfreda@gmail.com">Email</a></li>
+            <li><a href="https://www.linkedin.com/in/javasalfredabyp/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://github.com/javasalfreda/" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://wa.me/6285878513900" target="_blank" rel="noopener">WhatsApp</a></li>
+            <li><a href="https://www.instagram.com/javasalfreda_byp/" target="_blank" rel="noopener">Instagram</a></li>
+        </ul>
+    </div>
+</footer>
 </body>
 </html>
