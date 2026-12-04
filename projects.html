@@ -1,883 +1,717 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projects - Portfolio Javas Alfreda</title>
+    <title>Projects | Javas Alfreda</title>
+    <meta name="description" content="Analytics, automation, data engineering, data governance and machine learning projects by Javas Alfreda, plus a gallery of dashboards.">
+    <meta name="theme-color" content="#F2F5F4">
+    <link rel="canonical" href="https://javasalfreda.github.io/portfolio/projects.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Projects | Javas Alfreda">
+    <meta property="og:description" content="Analytics, automation, data engineering, data governance and machine learning projects by Javas Alfreda, plus a gallery of dashboards.">
+    <meta property="og:url" content="https://javasalfreda.github.io/portfolio/projects.html">
+    <meta property="og:image" content="https://javasalfreda.github.io/portfolio/images/foto-profil.jpg">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="preload" href="fonts/plus-jakarta-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/plus-jakarta-sans-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
 </head>
 <body>
-    <header>
-        <nav>
-            <div class="logo">
-                <a href="index.html">Javas Alfreda</a>
-            </div>
-            <button class="burger-menu" id="burgerMenu" aria-label="Toggle navigation" aria-expanded="false">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </button>
-            <ul id="mainNav">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About Me</a></li>
-                <li><a href="projects.html" class="active">Projects</a></li>
-                <li><a href="other_activities.html">Other Activities</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+    <nav class="nav container" aria-label="Main">
+        <a class="brand" href="index.html"><svg class="brand-mark" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><line x1="5" y1="5" x2="21" y2="5"/><line x1="5" y1="21" x2="21" y2="21"/><line x1="5" y1="5" x2="5" y2="21"/><line x1="21" y1="5" x2="21" y2="21"/><line x1="5" y1="5" x2="21" y2="21"/><line x1="21" y1="5" x2="5" y2="21"/><circle cx="5" cy="5" r="3.3"/><circle cx="21" cy="5" r="3.3" class="is-key"/><circle cx="5" cy="21" r="3.3"/><circle cx="21" cy="21" r="3.3"/></svg><span>Javas Alfreda</span></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+            <span class="nav-toggle-bars" aria-hidden="true"></span><span class="nav-toggle-label">Menu</span>
+        </button>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html" aria-current="page">Projects</a></li>
+            <li><a href="other_activities.html">Other activities</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+<main id="main">
+    <div class="container">
+        <header class="page-head">
+            <h1>Projects</h1>
+            <p>Work from LinkAja, Bukalapak, Euromedica and my own side projects. Select a project to read how it was built and what it changed.</p>
+        </header>
 
-    <main class="container">
-        <section id="projects-page">
-            <h1>My Projects</h1>
+        <div class="tabs" role="tablist" aria-label="Project types">
+            <button class="tab" role="tab" id="tab-work" aria-controls="work-projects" aria-selected="true">Work projects<span class="tab-count">21</span></button>
+            <button class="tab" role="tab" id="tab-dash" aria-controls="dashboard-projects" aria-selected="false" tabindex="-1">Dashboards<span class="tab-count">8</span></button>
+        </div>
 
-            <div class="tabs-nav">
-                <button class="tab-link active" data-tab="work-projects">Work Projects</button>
-                <button class="tab-link" data-tab="dashboard-projects">Dashboards</button>
-            </div>
-
-            <div id="work-projects" class="tab-content active">
-                <article class="activity-category">
-                    <div class="filter-container" id="work-project-filters">
-                        <button class="filter-btn active" data-filter="all">All</button>
-                        <button class="filter-btn" data-filter="python">Python</button>
-                        <button class="filter-btn" data-filter="bigquery">BigQuery</button>
-                        <button class="filter-btn" data-filter="spreadsheet">Spreadsheet</button>
-                        <button class="filter-btn" data-filter="automation">Automation</button>
-                        <button class="filter-btn" data-filter="machinelearning">Machine Learning</button>
-                        <button class="filter-btn" data-filter="webscrapping">Web Scraping</button>
-                        <button class="filter-btn" data-filter="datasecurity">Data Security</button>
-                        <button class="filter-btn" data-filter="others-work">Others</button>
-                    </div>
-
-                    <div class="work-project-summary-grid">
-                        <div class="summary-card" data-target="detail-project15" data-tools="artificialintelligence automation spreadsheet python visualization">
-                            <div class="summary-card-image-container">
-                                <img src="images/projects/project15.png" alt="StockVast AI">
-                            </div>
-                            <h3>StockVast AI — Smart Insights for Stocks & BTC</h3>
-                            <p class="summary-card-tools">Artificial Intelligence, Spreadsheet, Looker</p>
-                        </div>
-                        
-                        <div class="summary-card" data-target="detail-project14" data-tools="artificialintelligence automation spreadsheet python visualization">
-                            <div class="summary-card-image-container">
-                                <img src="images/projects/project14.png" alt="ViVast AI">
-                            </div>
-                            <h3>ViVast AI — Short Video Generator</h3>
-                            <p class="summary-card-tools">Artificial Intelligence, Spreadsheet, Looker</p>
-                        </div>
-
-                        <div class="summary-card" data-target="detail-project13" data-tools="artificialintelligence automation spreadsheet python visualization">
-                            <div class="summary-card-image-container">
-                                <img src="images/projects/project13.png" alt="FinFlow AI">
-                            </div>
-                            <h3>FinFlow AI — Automated Personal Cashflow System</h3>
-                            <p class="summary-card-tools">Artificial Intelligence, Spreadsheet, Looker</p>
-                        </div>
-                        
-                        <div class="summary-card" data-target="detail-project12" data-tools="snowflake streamlit python looker">
-                            <div class="summary-card-image-container">
-                                <img src="images/projects/project12.png" alt="Streamlit Dashboard Snowflake">
-                            </div>
-                            <h3>Streamlit Dashboard on Snowflake</h3>
-                            <p class="summary-card-tools">Streamlit, Snowflake, Python, Data Visualization</p>
-                        </div>
-
-                        <div class="summary-card" data-target="detail-project11" data-tools="bigquery gitlab datasecurity">
-                            <div class="summary-card-image-container">
-                                <img src="images/projects/project11.png" alt="BigQuery GitLab Framework">
-                            </div>
-                            <h3>BigQuery Approval Management</h3>
-                            <p class="summary-card-tools">BigQuery, GitLab, Data Governance</p>
-                        </div>
-
-                        <div class="summary-card" data-target="detail-project10" data-tools="artificialintelligence python webdev">
-                            <div class="summary-card-image-container">
-                                <img src="images/projects/project10.png" alt="DBGemmy">
-                            </div>
-                            <h3>DBGemmy - Generator Database Dummy</h3>
-                            <p class="summary-card-tools">Artificial Intelligence, Python</p>
-                        </div>
-
-                        <div class="summary-card" data-target="detail-project9" data-tools="automation excel spreadsheet bigquery looker">
-                            <div class="summary-card-image-container">
-                                <img src="images/projects/project9.png" alt="Promo Affinity Project at LinkAja">
-                            </div>
-                            <h3>Promo Affinity Project at LinkAja</h3>
-                            <p class="summary-card-tools">Excel, BigQuery, Looker</p>
-                        </div>
-
-                        <div class="summary-card" data-target="detail-project8" data-tools="automation excel spreadsheet bigquery gitlab airflow">
-                            <div class="summary-card-image-container">
-                                <img src="images/projects/project8.png" alt="Automation of Flagging System at LinkAja">
-                            </div>
-                            <h3>Automation of Flagging System at LinkAja</h3>
-                            <p class="summary-card-tools">Excel, BigQuery, Looker</p>
-                        </div>
-
-                        <div class="summary-card" data-target="detail-project7" data-tools="automation spreadsheet bigquery python">
-                            <div class="summary-card-image-container">
-                                <img src="images/projects/project7.jpg" alt="Automation of Fraud Checking System">
-                            </div>
-                            <h3>Automation of Fraud Checking System at Bukalapak</h3>
-                            <p class="summary-card-tools">Spreadsheet, BigQuery, Python, Looker Studio</p>
-                        </div>
-                        
-                        <div class="summary-card" data-target="detail-project6" data-tools="automation datasecurity spreadsheet bigquery python gitlab gcp">
-                            <div class="summary-card-image-container">
-                                <img src="images/projects/project6.jpg" alt="Automation of GCP Hardening Checking System">
-                            </div>
-                            <h3>Automation of GCP Hardening Checking System at Bukalapak</h3>
-                            <p class="summary-card-tools">Data Security, Spreadsheet, BigQuery, Python</p>
-                        </div>
-
-                        <div class="summary-card" data-target="detail-project5" data-tools="datasecurity riskassessment archer others-work">
-                            <div class="summary-card-image-container">
-                                <img src="images/projects/project5.jpg" alt="Tech Annual Risk Assessment Project">
-                            </div>
-                            <h3>Tech Annual Risk Assessment Project at Bukalapak</h3>
-                            <p class="summary-card-tools">Data Security, Risk Assessment, Archer</p>
-                        </div>
-
-                        <div class="summary-card" data-target="detail-project4" data-tools="webscrapping python bigquery">
-                            <div class="summary-card-image-container">
-                                <img src="images/projects/project4.png" alt="Scrapping Postal Code">
-                            </div>
-                            <h3>Web Scraping Project for Indonesian Postal Code Data</h3>
-                            <p class="summary-card-tools">Web Scraping, ETL, Python, BigQuery, Looker</p>
-                        </div>
-
-                        <div class="summary-card" data-target="detail-project3" data-tools="machinelearning python">
-                            <div class="summary-card-image-container">
-                                <img src="images/projects/project3.jpg" alt="Agrostock">
-                            </div>
-                            <h3>AGROSTOCK: Fruit Freshness Detection App Using a CNN Model</h3>
-                            <p class="summary-card-tools">Machine Learning, Python, Cloud Computing</p>
-                        </div>
-
-                        <div class="summary-card" data-target="detail-project2" data-tools="machinelearning python">
-                            <div class="summary-card-image-container">
-                                <img src="images/projects/project2.png" alt="COVID-19 Detection">
-                            </div>
-                            <h3>COVID-19 Detection Using X-Ray Images and Machine Learning Models</h3>
-                            <p class="summary-card-tools">Machine Learning, Python</p>
-                        </div>
-
-                        <div class="summary-card" data-target="detail-project1" data-tools="webscrapping machinelearning python">
-                            <div class="summary-card-image-container">
-                                <img src="images/projects/project1.jpg" alt="Sentiment Analysis">
-                            </div>
-                            <h3>Sentiment Analysis of Public Responses to the Semarang City Health Department</h3>
-                            <p class="summary-card-tools">Web Scraping, Machine Learning, Python, Streamlit</p>
-                        </div>
-
-                        <div class="summary-card" data-target="detail-project" data-tools="all python bigquery spreadsheet automation machinelearning webscrapping datasecurity others-work">
-                            <div class="summary-card-image-container">
-                                <img src="images/projects/other_projects.jpg" alt="Other Projects">
-                            </div>
-                            <h3>Other Projects</h3>
-                            <p class="summary-card-tools"></p>
-                        </div>
-                    </div>                
-
-                    <div class="detailed-projects-container">
-                        <article class="project-item project-item-detailed-view" id="detail-project13">
-                            <button class="back-to-grid-btn">&larr; Back to Project List</button>
-                            <div class="project-media-column">
-                                <img src="images/projects/project13.png" alt="FinFlow AI" class="project-main-image">
-                                <div class="project-additional-images">
-                                    <img src="images/projects/project13_detail1.png" alt="FinFlow AI Detail 1" class="additional-image-item">
-                                    <img src="images/projects/project13_detail2.png" alt="FinFlow AI Detail 2" class="additional-image-item">
-                                    <img src="images/projects/project13_detail3.png" alt="FinFlow AI Detail 3" class="additional-image-item">
-                                    <img src="images/projects/project13_detail4.png" alt="FinFlow AI Detail 4" class="additional-image-item">
-                                    <img src="images/projects/project13_detail5.png" alt="FinFlow AI Detail 5" class="additional-image-item">
-                                    <img src="images/projects/project13_detail6.png" alt="FinFlow AI Detail 6" class="additional-image-item">                                    
-                                </div>
-                            </div>
-                            <div class="project-content">
-                                <h2>FinFlow AI — Automated Personal Cashflow System</h2>
-                                <p><strong>Tools:</strong> Artificial Intelligence, Automation, n8n, Spreadsheet, Python, Looker</p>
-                                <p><strong>Description:</strong> This project builds an automated personal cashflow management system using n8n, enabling seamless expense and income tracking from multiple input sources. The workflow automates data capture from receipts using AI, parses financial notifications from Gmail, supports manual input via Telegram Bot, and stores results in Google Sheets for visualization in Looker Studio. It also includes an AI assistant on Telegram to analyze financial patterns and provide personalized insights.</p>
-                                <p><strong>Steps:</strong></p>
-                                <ul>
-                                    <li>Configure n8n workflow to capture cashflow data from three entry points: 1. Receipt scanning & OCR with AI; 2. Gmail financial transaction notifications; 3. Manual inputs via Telegram Bot.</li>
-                                    <li>Process and clean extracted data for structured recording.</li>
-                                    <li>Store all transactions into Google Sheets as a centralized data source.</li>
-                                    <li>Connect Looker Studio for dashboards and financial insights.</li>
-                                    <li>Integrate an AI assistant in Telegram for real-time financial Q&A and spending advice.</li>
-                                </ul>
-                                <p><strong>Results:</strong> Successfully delivered an automated personal finance system that reduces manual bookkeeping, centralizes cashflow data from multiple sources, and provides real-time visibility into financial behavior. Users can scan receipts, log spending through chat, and ask AI for personalized budgeting suggestions based on historical patterns.</p>
-                            </div>
-                        </article>
-                        
-                        <article class="project-item project-item-detailed-view" id="detail-project12">
-                            <button class="back-to-grid-btn">&larr; Back to Project List</button>
-                            <div class="project-media-column">
-                                <img src="images/projects/project12.png" alt="Streamlit Dashboard on Snowflake" class="project-main-image">
-                                <div class="project-additional-images">
-                                    <img src="images/projects/project12_detail1.png" alt="Snowflake Detail 1" class="additional-image-item">
-                                    <img src="images/projects/project12_detail2.png" alt="Snowflake Detail 2" class="additional-image-item">
-                                </div>
-                            </div>
-                            <div class="project-content">
-                                <h2>Streamlit Dashboard on Snowflake</h2>
-                                <p><strong>Tools:</strong> Streamlit, Snowflake, Python, Data Visualization</p>
-                                <p><strong>Description:</strong> This project builds a custom dashboard using Streamlit on top of Snowflake, providing an interactive platform for business users and analysts to visualize data directly from Snowflake.</p>
-                                <p><strong>Steps:</strong></p>
-                                <ul>
-                                    <li>Connect Streamlit application with Snowflake warehouse.</li>
-                                    <li>Design and develop dashboards with interactive filters, charts, and metrics.</li>
-                                    <li>Optimize queries for real-time data visualization.</li>
-                                    <li>Deploy dashboard for team and stakeholder usage.</li>
-                                </ul>
-                                <p><strong>Results:</strong> Delivered an interactive, user-friendly dashboard that leverages Snowflake’s data warehouse performance with the flexibility of Streamlit for visualization.</p>
-                            </div>
-                        </article>
-
-                        <article class="project-item project-item-detailed-view" id="detail-project11">
-                            <button class="back-to-grid-btn">&larr; Back to Project List</button>
-                            <div class="project-media-column">
-                                <img src="images/projects/project11.png" alt="BigQuery GitLab Framework" class="project-main-image">
-                                    <img src="images/projects/project11_detail1.png" alt="BigQuery GitLab Framework" class="additional-image-item">
-                                    <img src="images/projects/project11_detail2.png" alt="BigQuery GitLab Framework" class="additional-image-item">
-                            </div>
-                            <div class="project-content">
-                                <h2>BigQuery Approval Management</h2>
-                                <p><strong>Tools:</strong> BigQuery, GitLab, Data Governance</p>
-                                <p><strong>Description:</strong> This project establishes a framework to connect BigQuery with GitLab, enabling version control, review processes, and stronger data governance for SQL scripts and data models. All changes are tracked to ensure security, accountability, and compliance. The system also includes an audit mechanism to monitor all query activities and restrict high-risk commands such as <code>DROP</code>, <code>DELETE</code>, and <code>UPDATE</code> without proper approval.</p>
-                                <p><strong>Steps:</strong></p>
-                                <ul>
-                                    <li>Integrate GitLab CI/CD with BigQuery environment.</li>
-                                    <li>Enable peer-review process for SQL queries and schema updates.</li>
-                                    <li>Automate deployments to production with approval gates.</li>
-                                    <li>Implement an audit system to log all query activities in BigQuery.</li>
-                                    <li>Ensure version history and rollback capabilities for queries.</li>
-                                </ul>
-                                <p><strong>Results:</strong> Improved data governance, safer production deployments, full query activity auditing, and minimized risk of destructive changes through strict approval control and transparent review processes across the data team.</p>
-                            </div>
-                        </article>
-
-                        <article class="project-item project-item-detailed-view" id="detail-project10">
-                            <button class="back-to-grid-btn">&larr; Back to Project List</button>
-                            <div class="project-media-column">
-                                <img src="images/projects/project10.png" alt="DBGemmy" class="project-main-image">
-                                <div class="project-additional-images">
-                                    <img src="images/projects/project10_detail1.png" alt="DBGemmy Detail 1" class="additional-image-item">
-                                    <img src="images/projects/project10_detail2.png" alt="DBGemmy Detail 2" class="additional-image-item">
-                                    <img src="images/projects/project10_detail3.png" alt="DBGemmy Detail 3" class="additional-image-item">
-                                </div>
-                            </div>
-                            <div class="project-content">
-                                <h2>DBGemmy - Generator Database Dummy</h2>
-                                <p><strong>Tools:</strong> Artificial Intelligence (AI), Python, Web Development</p>
-                                <p><strong>Description:</strong> Developed an AI-powered web application called <i>DBGemmy</i> that generates realistic dummy databases using Gemini API and various Python concepts. This tool automates the creation of sample datasets in table format, enabling developers and analysts to quickly simulate data for testing, prototyping, and demonstration purposes.</p>
-                                <p><strong>Steps:</strong></p>
-                                <ul>
-                                    <li>Needs Analysis: Identified the need for customizable dummy data to support development, testing, and learning use cases.</li>
-                                    <li>Technology Integration: Combined various Python concepts with Gemini’s AI API to generate diverse and context-aware data fields.</li>
-                                    <li>Web Development: Built a user-friendly web interface for table generation using Flask/Streamlit.</li>
-                                    <li>Dynamic Input Handling: Implemented logic for users to define the context, column names, data types, and number of rows.</li>
-                                    <li>Data Generation: Enabled real-time generation of structured dummy data in tabular format.</li>
-                                    <li>Output & Export: Added functionality to display data on the web and optionally export it to CSV, Excel, or other formats (soon).</li>                                    
-                                </ul>
-                                <p><strong>Results:</strong> Successfully launched <i>DBGemmy</i>, a practical AI-driven dummy data generator that simplifies data creation workflows for developers. The tool has enabled faster prototyping and more realistic testing environments through automated, customizable dummy datasets.</p>
-                            </div>
-                        </article>
-
-                        <article class="project-item project-item-detailed-view" id="detail-project9">
-                            <button class="back-to-grid-btn">&larr; Back to Project List</button>
-                            <div class="project-media-column">
-                                <img src="images/projects/project9.png" alt="Promo Affinity Project at LinkAja" class="project-main-image">
-                                <div class="project-additional-images">
-                                    <img src="images/projects/project9_detail1.png" alt="Promo Affinity 1" class="additional-image-item">
-                                </div>
-                            </div>
-                            <div class="project-content">
-                                <h2>Promo Affinity Project at LinkAja</h2>
-                                <p><strong>Tools:</strong> Automation, Excel, BigQuery, Looker, Confluence</p>
-                                
-                                <p><strong>Description:</strong> Implemented the Promo Affinity Project at LinkAja to enhance targeted marketing by analyzing user behavior, preferences, and products. The project aimed to optimize promotional strategies, improve user engagement, and increase conversion rates through data-driven insights.</p>
-                                
-                                <p><strong>Steps:</strong></p>
-                                <ul>
-                                    <li><strong>Assessment Data:</strong> Conducted assessments on the related services to ensure the required data is available and meets business needs.</li>
-                                    <li><strong>Data Collection & Analysis:</strong> Aggregated and analyzed transaction data in BigQuery to identify user affinity patterns.</li>
-                                    <li><strong>Segmentation:</strong> Created dynamic user segments based on purchase behavior and engagement levels.</li>
-                                    <li><strong>Visualization:</strong> Created real-time dashboards in Looker to monitor promo performance and user engagement.</li>
-                                    <li><strong>Documentation:</strong> Maintained detailed records in Confluence for cross-team accessibility.</li>
-                                </ul>
-                                
-                                <p><strong>Results:</strong> Enabled targeted promotions with improved accuracy, boosted user engagement, and enhanced promotional effectiveness through precise data segmentation and real-time performance monitoring.</p>
-                            </div>
-                        </article>
-
-                        <article class="project-item project-item-detailed-view" id="detail-project8">
-                            <button class="back-to-grid-btn">&larr; Back to Project List</button>
-                            <div class="project-media-column">
-                                <img src="images/projects/project8.png" alt="Flagging System LinkAja" class="project-main-image">
-                                    <img src="images/projects/project8_detail1.png" alt="Flagging System LinkAja" class="additional-image-item">
-                                    <img src="images/projects/project8_detail2.png" alt="Flagging System LinkAja" class="additional-image-item">                                
-                            </div>
-                            <div class="project-content">
-                                <h2>Automation of Flagging System at LinkAja</h2>
-                                <p><strong>Tools:</strong> Automation, Excel, BigQuery, GitLab, Looker.</p>
-                                <p><strong>Description:</strong> Developed and implemented an automated flagging system in the LinkAja app to differentiate between “whitelisted” and “blacklisted” users who are eligible for further actions, such as promotion flagging, target disbursement, new feature target, and more, thereby eliminating manual processes and enhancing efficiency.</p>
-                                <p><strong>Steps:</strong></p>
-                                <ul>
-                                    <li>Data Assessment & Collaboration: Worked with relevant teams to analyze data needs.</li>
-                                    <li>Procedure Development: Searched for source tables in BigQuery and built temporary tables for non-BigQuery data, then developed procedures in BigQuery.</li>
-                                    <li>Automation: Integrated the process with Airflow for full automation.</li>
-                                    <li>Monitoring & Visualization: Set up real-time monitoring in Looker.</li>
-                                    <li>Validation & Testing: Ensured system accuracy and reliability.</li>
-                                    <li>Documentation: Maintained detailed records in Confluence for cross-team accessibility.</li>
-                                </ul>
-                                <p><strong>Results:</strong> Achieved nearly 100% operational efficiency, minimizing manual tasks and providing accurate, real-time reporting.</p>
-                            </div>
-                        </article>
-
-                        <article class="project-item project-item-detailed-view" id="detail-project7">
-                            <button class="back-to-grid-btn">&larr; Back to Project List</button>
-                            <div class="project-media-column">
-                                <img src="images/projects/project7.jpg" alt="Automation Fraud Checking" class="project-main-image">
-                            </div>
-                            <div class="project-content">
-                                <h2>Automation of Fraud Checking System at Bukalapak</h2>
-                                <p><strong>Tools:</strong> Automation, Fraud Analysis, Spreadsheet, BigQuery, Python, Looker Studio.</p>
-                                <p><strong>Description:</strong> Developed and implemented an automated fraud checking system at Bukalapak to enhance efficiency, accuracy, and reduce potential losses from fraudulent transactions.</p>
-                                <p><strong>Steps:</strong></p>
-                                <ul>
-                                    <li>Needs Analysis: Collaborated with product and relevant teams to understand existing processes.</li>                      
-                                    <li>System Design: Integrated Spreadsheet, BigQuery, Python, GitLab, and Looker Studio, utilizing Pub/Sub, Docker, and Airflow.</li>
-                                    <li>Implementation: Automated data processing in BigQuery, applied fraud detection logic in Python, and visualized results in Looker Studio for real-time monitoring.</li>
-                                    <li>Optimization: Improved system performance for handling large data volumes efficiently.</li>
-                                    <li>Validation & Testing: Ensured system accuracy and reliability.</li>
-                                    <li>Documentation: Maintained detailed records in Confluence for cross-team accessibility.</li>
-                                </ul>
-                                <p><strong>Results:</strong> Delivered a robust system that streamlined fraud detection, minimized manual tasks, provided real-time, accurate reporting, and enhancing operational efficiency up to 90%.</p>
-                            </div>
-                        </article>
-                        
-                        <article class="project-item project-item-detailed-view" id="detail-project6">
-                            <button class="back-to-grid-btn">&larr; Back to Project List</button>
-                            <div class="project-media-column">
-                                <img src="images/projects/project6.jpg" alt="GCP Hardening" class="project-main-image">
-                            </div>
-                            <div class="project-content">
-                                <h2>Automation of GCP Hardening Checking System at Bukalapak</h2>
-                                <p><strong>Tools:</strong> Automation, Data Security, Spreadsheet, BigQuery, Python, GitLab.</p>
-                                <p><strong>Description:</strong> Developed and implemented an automated security checking (hardening) system for Bukalapak’s Google Cloud Platform (GCP) to enhance security and ensure compliance with internal policies and external regulations (e.g., UU PDP, GDPR).</p>
-                                <p><strong>Steps:</strong></p>
-                                <ul>
-                                    <li>Needs Analysis: Collaborated with product, infrastructure, and compliance teams to identify security gaps and regulatory needs in GCP.</li>
-                                    <li>System Design: Designed a modular system to assess GCP configurations against security benchmarks and policy standards.</li>
-                                    <li>Implementation: Developed Python-based automation integrated with GitLab CI/CD to continuously scan and evaluate security settings.</li>
-                                    <li>Optimization: Improved performance through API batching, metadata caching in BigQuery, and automated alerting/reporting workflows.</li>
-                                    <li>Validation & Testing: Conducted functional testing across environments and validated results with the security team for accuracy.</li>
-                                    <li>Documentation: Documented implementation, rule logic, and response procedures to ensure maintainability and compliance.</li>                                    
-                                </ul>
-                                <p><strong>Results:</strong> Delivered a proactive system for continuous security monitoring, early risk detection, and improved compliance, significantly boosting security practices in Bukalapak’s GCP environment.</p>
-                            </div>
-                        </article>
-
-                        <article class="project-item project-item-detailed-view" id="detail-project5">
-                            <button class="back-to-grid-btn">&larr; Back to Project List</button>
-                            <div class="project-media-column">
-                                <img src="images/projects/project5.jpg" alt="Risk Assessment Bukalapak" class="project-main-image">
-                            </div>
-                            <div class="project-content">
-                                <h2>Tech Annual Risk Assessment Project at Bukalapak</h2>
-                                <p><strong>Tools:</strong> Data Security, Risk Assessment, Archer, Spreadsheet.</p>
-                                <p><strong>Description:</strong> Conducted annual risk assessments within the technology domain at Bukalapak. Assisted multiple business units, including Buka Investasi Bersama, BukaSend & Logistics, Lapak Gaming, Financing Marketplace, and the Data Engineering Team — in carrying out their annual risk assessments.</p>
-                                <p><strong>Steps:</strong></p>
-                                <ul>
-                                    <li>Led a structured risk assessment process at Bukalapak.</li>
-                                    <li>Involving coordination with business units</li>
-                                    <li>Identification and analysis of technology-related risks using the RSCA format from Archer.</li>
-                                    <li>Development of mitigation strategies, comprehensive documentation via the Archer Dashboard.</li>
-                                    <li>Continuous follow-up to monitor risk mitigation progress.</li>
-                                </ul>
-                                <p><strong>Results:</strong> The project provided clear insights into technological risks across Bukalapak's business units and led to effective mitigation strategies, resulting in stronger system resilience, better regulatory compliance, and improved risk management.</p>
-                            </div>
-                        </article>
-
-                        <article class="project-item project-item-detailed-view" id="detail-project4">
-                            <button class="back-to-grid-btn">&larr; Back to Project List</button>
-                            <div class="project-media-column">
-                                <img src="images/projects/project4.png" alt="Scrapping Postal Code" class="project-main-image">
-                                    <img src="images/projects/project4_detail1.png" alt="Scrapping Postal Code" class="additional-image-item">
-                            </div>
-                            <div class="project-content">
-                                <h2>Web Scraping Project for Indonesian Postal Code Data</h2>
-                                <p><strong>Tools:</strong> Web Scraping, ETL, Python, BigQuery, Looker</p>
-                                <p><strong>Description:</strong> This project aims to automatically collect postal code data from the <a href="https://kodepos.posindonesia.co.id/" target="_blank">Kodepos Indonesia website</a>. This data is needed to enrich geographical information such as provinces, cities, districts, sub-districts, and postal codes, which are used for various business data analysis and processing needs.</p>
-                                <p>The data collection process is carried out using web scraping or API retrieval techniques, and the results are processed into table format in BigQuery. The project focuses on efficiency, accuracy, and ensuring the collected data meets the specific needs of the users.</p>
-                                <p><strong>Definition of Ready (DoR):</strong></p>
-                                <ul>
-                                    <li>Create Syntax to Scrape Website</li>
-                                    <li>Scrape Data from Website</li>
-                                </ul>
-                                <p><strong>Definition of Done (DoD):</strong></p>
-                                <ul>
-                                    <li>Sync and update to datamart geo_map</li>
-                                </ul>
-                            </div>
-                        </article>
-
-                        <article class="project-item project-item-detailed-view" id="detail-project3">
-                            <button class="back-to-grid-btn">&larr; Back to Project List</button>
-                            <div class="project-media-column">
-                                <img src="images/projects/project3.jpg" alt="AGROSTOCK" class="project-main-image"> 
-                            </div>
-                            <div class="project-content">
-                                <h2>AGROSTOCK: Fruit Freshness Detection App Using a CNN Model</h2>
-                                <p><strong>Tools:</strong> Machine Learning, Python.</p>
-                                <p><strong>Description:</strong> This project developed a CNN-based image processing model to assess fruit freshness based on visual appearance and suitability for consumption.</p>
-                                <p><strong>Steps:</strong></p>
-                                <ul>
-                                    <li>Data Collection: Collected a labeled dataset of fruit images categorized by freshness levels.</li>
-                                    <li>Image Preprocessing: Applied resizing, normalization, and data augmentation to improve dataset quality and diversity.</li>
-                                    <li>Model Construction: Built a Convolutional Neural Network (CNN) model architecture suitable for image classification tasks.</li>
-                                    <li>Model Training: Trained the CNN model using the processed dataset to recognize patterns related to fruit freshness.</li>
-                                    <li>Model Validation: Tested the model on unseen data to evaluate its accuracy in classifying fruit freshness levels.</li>
-                                    <li>Optimization and Fine-Tuning: Improved the model’s performance through hyperparameter tuning and optimization techniques.</li>
-                                    <li>Implementation: Deployed the trained model into an application to detect fruit freshness easily and efficiently.</li>
-                                  </ul>                                                                           
-                                <p><strong>Results:</strong> This project developed a machine learning model to assist in detecting fruit freshness, with its accuracy and performance thoroughly evaluated for reliability.</p> 
-                                <a href="https://github.com/kdanu/capstone" target="_blank" class="cta-button small">GitHub</a>
-                            </div>
-                        </article> 
-
-                        <article class="project-item project-item-detailed-view" id="detail-project2">
-                            <button class="back-to-grid-btn">&larr; Back to Project List</button>
-                            <div class="project-media-column">
-                                <img src="images/projects/project2.png" alt="COVID-19 Detection" class="project-main-image">
-                            </div>
-                            <div class="project-content">
-                                <h2>COVID-19 Detection Using X-Ray Images and Machine Learning Models</h2>
-                                <p><strong>Tools:</strong> Machine Learning, Python.</p>
-                                <p><strong>Description:</strong> This project develops a CNN-based machine learning model to detect potential COVID-19 cases by analyzing patterns in X-ray images.</p>
-                                <p><strong>Steps:</strong></p>
-                                <ul>
-                                    <li>Data Collection: Gathered a dataset of X-ray images including COVID-19 positive, negative, and other lung conditions like pneumonia or normal cases.</li>
-                                    <li>Image Preprocessing: Normalized pixel intensity and resized images to prepare the data for modeling.</li>
-                                    <li>Model Construction: Built a CNN architecture designed for detecting COVID-19 from X-ray images.</li>
-                                    <li>Model Training: Trained the CNN model to recognize patterns linked to COVID-19 in the preprocessed images.</li>
-                                    <li>Model Validation: Tested the model on unseen data to evaluate its ability to distinguish between COVID-19 positive and negative cases.</li>
-                                    <li>Optimization and Fine-Tuning: Improved the model's accuracy and generalization through hyperparameter tuning and architecture adjustments.</li>
-                                  </ul>                                      
-                                <p><strong>Results:</strong> This project developed a machine learning model to assist in detecting potential COVID-19 cases from X-ray images, with its accuracy and performance thoroughly evaluated for reliability.</p>
-                            </div>
-                        </article> 
-
-                        <article class="project-item project-item-detailed-view" id="detail-project1">
-                            <button class="back-to-grid-btn">&larr; Back to Project List</button>
-                            <div class="project-media-column">
-                                <img src="images/projects/project1.jpg" alt="Sentiment Analysis" class="project-main-image">
-                            </div>
-                            <div class="project-content">
-                                <h2>Sentiment Analysis of Public Responses to the Semarang City Health Department</h2>
-                                <p><strong>Tools:</strong> Sentiment Analysis, Web Scraping, Machine Learning, Python, Streamlit.</p>
-                                <p><strong>Description:</strong> Conducted annual risk assessments within the technology domain at Bukalapak. Assisted multiple business units, including Buka Investasi Bersama, BukaSend & Logistics, Lapak Gaming, Financing Marketplace, and the Data Engineering Team — in carrying out their annual risk assessments.</p>
-                                <p><strong>Steps:</strong></p>
-                                <ul>
-                                    <li>Data Collection: Scraped comment data from Dinkes Semarang’s Instagram posts, covering positive, negative, and neutral sentiments.</li>
-                                    <li>Data Preprocessing: Processed the text data through tokenization, stopword removal, and stemming/lemmatization to prepare for modeling.</li>
-                                    <li>Model Building: Developed multiple sentiment classification models, including TF-IDF, Word2Vec, CNN, Random Forest, SVM, and LSTM.</li>
-                                    <li>Model Training: Trained models on the preprocessed dataset to detect sentiment patterns effectively.</li>
-                                    <li>Model Evaluation: Assessed model performance using accuracy, precision, recall, and F1-score.</li>
-                                    <li>Optimization: Fine-tuned models to enhance performance and generalization.</li>
-                                    <li>Deployment: Integrated models into Streamlit and Gradio for real-time sentiment analysis of new Instagram comments.</li>
-                                  </ul>                                      
-                                <p><strong>Results:</strong> This project produced machine learning models to analyze public sentiment on Instagram related to the Semarang City Health Department, providing insights into perceptions of local health services.</p>
-                                <a href="https://github.com/datascienceid/project-sentiment-dkk-semarang" target="_blank" class="cta-button small">GitHub</a>
-                            </div>
-                        </article> 
-
-                        <!-- for other projects -->
-                        <article class="project-item project-item-detailed-view" id="detail-project">
-                            <button class="back-to-grid-btn">&larr; Back to Project List</button>
-                            <div class="project-media-column">
-                                <img src="images/projects/other_projects.jpg" alt="Other Projects" class="project-main-image">
-                                    <img src="images/projects/other_projects_detail1.png" alt="Other Projects 1" class="additional-image-item">
-                            </div>
-                        
-                            <div class="project-content">
-                                <h2>Other Projects: Building Scalable Analytics and Governance Frameworks</h2>                        
-                                <ul>
-                                    <li>
-                                        <strong>⚙️ Data Pipeline & Automation</strong><br>
-                                        Automated ingestion, transformation, and merge-upsert processes in GCP and Snowflake. Reduced manual intervention and improved data freshness through scheduled pipelines.<br>
-                                        <strong>Key Outcomes:</strong> Increased operational efficiency and consistency in daily data processing.<br>
-                                        <strong>Example tasks:</strong> Automated onboarding/offboarding workflows for new data pipelines; Scheduled ingestion processes in Dataform and Cloud Composer; Developed merge-upsert scripts for Digipos and SPBU datasets.
-                                    </li>
-                                    
-                                    <li>
-                                        <strong>📊 Data Visualization & Looker/Analytics</strong><br>
-                                        Designed and maintained 70+ dashboards in Looker to support product, marketing, and operations analytics. Built reusable LookML models for unified metric tracking.<br>
-                                        <strong>Key Outcomes:</strong> Improved data-driven decision-making and cross-team visibility of KPIs.<br>
-                                        <strong>Example tasks:</strong> Created dashboards for transaction performance and user retention; Reviewed LookML metrics for consistency; Developed BAU dashboards for business stakeholders.
-                                    </li>
-                        
-                                    <li>
-                                        <strong>🧩 BigQuery Development & Data Modeling</strong><br>
-                                        Improved data model design and optimized complex SQL queries to ensure scalability and maintainability. Supported data marts for product and merchant analytics.<br>
-                                        <strong>Key Outcomes:</strong> Enhanced query performance and improved reliability of analytical datasets.<br>
-                                        <strong>Example tasks:</strong> Optimized queries by partitioning and clustering; Created data warehouses and data marts for business purposes; Adjusted schema for several procedures (PRCs); Debugged and refined materialized views.
-                                    </li>
-                        
-                                    <li>
-                                        <strong>🔐 Data Governance & Access Control</strong><br>
-                                        Implemented RBAC frameworks across Snowflake and GCP, ensuring compliance with GDPR, UU PDP, and internal data governance standards.<br>
-                                        <strong>Key Outcomes:</strong> Strengthened security posture and standardized access control processes.<br>
-                                        <strong>Example tasks:</strong> Created and managed all roles in LinkAja; Reviewed and updated access privileges; Standardized request and approval procedures.
-                                    </li>
-                        
-                                    <li>
-                                        <strong>🗂️ Documentation & Process Standardization</strong><br>
-                                        Authored and maintained technical documentation for workflows, data repositories, and SOPs. Defined DoR (Definition of Ready) and DoD (Definition of Done) for Data Platform operations.<br>
-                                        <strong>Key Outcomes:</strong> Improved collaboration, onboarding efficiency, and audit readiness.<br>
-                                        <strong>Example tasks:</strong> Created documentation for various projects; Developed Snowflake onboarding guide; Standardized SOP templates for data change management.
-                                    </li>
-                        
-                                    <li>
-                                        <strong>🧹 Data Quality & Validation</strong><br>
-                                        Designed a proof-of-concept framework for monitoring data quality across core datasets. Implemented validation and deduplication processes to ensure data integrity.<br>
-                                        <strong>Key Outcomes:</strong> Established baseline standards for continuous data quality improvement.<br>
-                                        <strong>Example tasks:</strong> Evaluated tools for Data Quality Framework; Designed validation scripts to detect duplicate data; Defined metrics for data completeness and accuracy.
-                                    </li>
-                        
-                                    <li>
-                                        <strong>🧠 Business-as-Usual (BAU) & Ad-hoc Analysis</strong><br>
-                                        Delivered ad-hoc analytics and daily monitoring for product and business stakeholders, ensuring timely and reliable insights.<br>
-                                        <strong>Key Outcomes:</strong> Maintained business continuity through consistent and actionable data delivery.<br>
-                                        <strong>Example tasks:</strong> Extracted transaction data for JMTO and Digipos; Provided SQL analysis for fraud monitoring; Generated daily and weekly executive reports.
-                                    </li>
-                                </ul>
-                            </div>
-                        </article>
-                    </div>
-                </article> 
+        <section class="tab-panel" id="work-projects" role="tabpanel" aria-labelledby="tab-work">
+            <div class="filters" role="group" aria-label="Filter projects" data-filter-for="work-grid" data-noun="projects">
+                <button class="filter" type="button" data-filter="all" aria-pressed="true">All</button>
+                <button class="filter" type="button" data-filter="analytics" aria-pressed="false">Analytics &amp; BI</button>
+                <button class="filter" type="button" data-filter="automation" aria-pressed="false">Automation</button>
+                <button class="filter" type="button" data-filter="engineering" aria-pressed="false">Data engineering</button>
+                <button class="filter" type="button" data-filter="governance" aria-pressed="false">Governance &amp; security</button>
+                <button class="filter" type="button" data-filter="ml" aria-pressed="false">Machine learning &amp; AI</button>
             </div>
 
-            <div id="dashboard-projects" class="tab-content">
-                <article class="activity-category">
-                    <div class="filter-container" id="dashboard-filters">
-                        <button class="filter-btn active" data-filter="all">All</button>
-                        <button class="filter-btn" data-filter="looker">Looker</button>
-                        <button class="filter-btn" data-filter="tableau">Tableau</button>
-                        <button class="filter-btn" data-filter="snowsight">Snowsight</button>
-                        <button class="filter-btn" data-filter="others-dashboard">Others</button>
-                    </div>
-
-                    <div class="dashboard-grid">
-                        <a target="_blank" class="dashboard-card" data-tools="looker">
-                            <div class="dashboard-image-container">
-                                <img src="images/projects/dashboard8.png" alt="Dashboard Service Performance">
-                            </div>
-                            <h3>Monitoring Service Performance</h3>
-                            <p class="dashboard-tools">Looker</p>
-                        </a>  
-                        <a target="_blank" class="dashboard-card" data-tools="looker">
-                            <div class="dashboard-image-container">
-                                <img src="images/projects/dashboard7.png" alt="Dashboard User Activity">
-                            </div>
-                            <h3>User Activity Monitoring</h3>
-                            <p class="dashboard-tools">Looker</p>
-                        </a>
-                        <a target="_blank" class="dashboard-card" data-tools="snowsight">
-                            <div class="dashboard-image-container">
-                                <img src="images/projects/dashboard6.png" alt="Dashboard Pertamina Onboarding Performance">
-                            </div>
-                            <h3>Pertamina Onboarding Performance</h3>
-                            <p class="dashboard-tools">Snowsight</p>
-                        </a>  
-                        <a target="_blank" class="dashboard-card" data-tools="snowsight">
-                            <div class="dashboard-image-container">
-                                <img src="images/projects/dashboard5.png" alt="Dashboard Pertamina E-Voucher Performance">
-                            </div>
-                            <h3>Pertamina E-Voucher Performance</h3>
-                            <p class="dashboard-tools">Snowsight</p>
-                        </a>  
-                        <a target="_blank" class="dashboard-card" data-tools="looker">
-                            <div class="dashboard-image-container">
-                                <img src="images/projects/dashboard4.png" alt="Dashboard eKYC Submission Journey">
-                            </div>
-                            <h3>eKYC Submission Journey</h3>
-                            <p class="dashboard-tools">Looker</p>
-                        </a>  
-                        <a target="_blank" class="dashboard-card" data-tools="looker">
-                            <div class="dashboard-image-container">
-                                <img src="images/projects/dashboard3.png" alt="Dashboard Monitoring User Deduction">
-                            </div>
-                            <h3>Monitoring User Deduction</h3>
-                            <p class="dashboard-tools">Looker</p>
-                        </a>     
-                        <a target="_blank" class="dashboard-card" data-tools="looker">
-                            <div class="dashboard-image-container">
-                                <img src="images/projects/dashboard2.png" alt="Dashboard Disbursement Performance">
-                            </div>
-                            <h3>Disbursement Performance</h3>
-                            <p class="dashboard-tools">Looker</p>
-                        </a>
-                        <a href="#" target="_blank" class="dashboard-card" data-tools="tableau others-dashboard"> <div class="dashboard-image-container">
-                                <img src="images/projects/dashboard1.png" alt="Dashboard Indonesia COVID-19 Monitoring">
-                            </div>
-                            <h3>Indonesia COVID-19 Monitoring</h3>
-                            <p class="dashboard-tools">Tableau</p>
-                        </a>                         
-                    </div>
-                    <p class="placeholder-text" style="text-align:center; margin-top: 40px; font-style:italic; color: #777;">
-                        More dashboard showcases will be added soon.
-                    </p>
-                </article>
+            <div class="project-grid" id="work-grid">
+                <button class="card" type="button" data-project="detail-dwh-euromedica" data-tags="engineering analytics">
+                    <span class="cover" aria-hidden="true">Data warehouse &amp; marketing ROI</span>
+                    <span class="card-body"><span class="card-context">Euromedica Group</span><span class="card-title">Centralized data warehouse and marketing ROI analytics</span><span class="card-tags">Data warehouse, ETL, revenue attribution</span></span>
+                </button>
+                <button class="card" type="button" data-project="detail-project7" data-tags="automation analytics">
+                    <span class="card-media"><img src="images/projects/project7.jpg" alt="" loading="lazy"></span>
+                    <span class="card-body"><span class="card-context">Bukalapak</span><span class="card-title">Automated fraud checking system</span><span class="card-tags">BigQuery, Python, Airflow, Docker, Looker Studio</span></span>
+                </button>
+                <button class="card" type="button" data-project="detail-project11" data-tags="governance engineering">
+                    <span class="card-media"><img src="images/projects/project11.png" alt="" loading="lazy"></span>
+                    <span class="card-body"><span class="card-context">LinkAja</span><span class="card-title">BigQuery approval management</span><span class="card-tags">BigQuery, GitLab CI/CD, data governance</span></span>
+                </button>
+                <button class="card" type="button" data-project="detail-project9" data-tags="analytics">
+                    <span class="card-media"><img src="images/projects/project9.png" alt="" loading="lazy"></span>
+                    <span class="card-body"><span class="card-context">LinkAja</span><span class="card-title">Promo affinity analysis</span><span class="card-tags">BigQuery, Excel, Looker, Confluence</span></span>
+                </button>
+                <button class="card" type="button" data-project="detail-project8" data-tags="automation engineering">
+                    <span class="card-media"><img src="images/projects/project8.png" alt="" loading="lazy"></span>
+                    <span class="card-body"><span class="card-context">LinkAja</span><span class="card-title">Automated user flagging system</span><span class="card-tags">BigQuery, Airflow, GitLab, Looker</span></span>
+                </button>
+                <button class="card" type="button" data-project="detail-service-monitoring" data-tags="analytics engineering">
+                    <span class="card-media"><img src="images/projects/dashboard8.png" alt="" loading="lazy"></span>
+                    <span class="card-body"><span class="card-context">LinkAja</span><span class="card-title">Service performance monitoring system</span><span class="card-tags">BigQuery, Snowflake, Looker, Redash, Streamlit</span></span>
+                </button>
+                <button class="card" type="button" data-project="detail-project12" data-tags="analytics engineering">
+                    <span class="card-media"><img src="images/projects/project12.png" alt="" loading="lazy"></span>
+                    <span class="card-body"><span class="card-title">Streamlit dashboard on Snowflake</span><span class="card-tags">Streamlit, Snowflake, Python</span></span>
+                </button>
+                <button class="card" type="button" data-project="detail-project13" data-tags="ml automation analytics">
+                    <span class="card-media"><img src="images/projects/project13.png" alt="" loading="lazy"></span>
+                    <span class="card-body"><span class="card-context">Personal project</span><span class="card-title">FinFlow AI: automated personal cashflow system</span><span class="card-tags">n8n, AI, Telegram bot, Google Sheets, Looker Studio</span></span>
+                </button>
+                <button class="card" type="button" data-project="detail-project15" data-tags="ml automation">
+                    <span class="card-media"><img src="images/projects/project15.png" alt="" loading="lazy"></span>
+                    <span class="card-body"><span class="card-context">Personal project</span><span class="card-title">StockVast AI: smart insights for stocks and BTC</span><span class="card-tags">AI, automation, spreadsheet, Looker</span></span>
+                </button>
+                <button class="card" type="button" data-project="detail-project14" data-tags="ml automation">
+                    <span class="card-media"><img src="images/projects/project14.png" alt="" loading="lazy"></span>
+                    <span class="card-body"><span class="card-context">Personal project</span><span class="card-title">ViVast AI: short video generator</span><span class="card-tags">AI, automation</span></span>
+                </button>
+                <button class="card" type="button" data-project="detail-project10" data-tags="ml">
+                    <span class="card-media"><img src="images/projects/project10.png" alt="" loading="lazy"></span>
+                    <span class="card-body"><span class="card-context">Personal project</span><span class="card-title">DBGemmy: dummy database generator</span><span class="card-tags">Gemini API, Python, web app</span></span>
+                </button>
+                <button class="card" type="button" data-project="detail-project6" data-tags="governance automation">
+                    <span class="card-media"><img src="images/projects/project6.jpg" alt="" loading="lazy"></span>
+                    <span class="card-body"><span class="card-context">Bukalapak</span><span class="card-title">Automated GCP hardening checks</span><span class="card-tags">Python, GitLab CI/CD, BigQuery, data security</span></span>
+                </button>
+                <button class="card" type="button" data-project="detail-dlp" data-tags="governance automation">
+                    <span class="cover cover-ink" aria-hidden="true">Email DLP</span>
+                    <span class="card-body"><span class="card-context">Bukalapak</span><span class="card-title">Email data loss prevention automation</span><span class="card-tags">Data security, automation</span></span>
+                </button>
+                <button class="card" type="button" data-project="detail-project5" data-tags="governance">
+                    <span class="card-media"><img src="images/projects/project5.jpg" alt="" loading="lazy"></span>
+                    <span class="card-body"><span class="card-context">Bukalapak</span><span class="card-title">Tech annual risk assessment</span><span class="card-tags">Risk assessment, Archer, spreadsheet</span></span>
+                </button>
+                <button class="card" type="button" data-project="detail-pdmapping" data-tags="governance">
+                    <span class="cover cover-deep" aria-hidden="true">Personal data mapping</span>
+                    <span class="card-body"><span class="card-context">Bukalapak</span><span class="card-title">Company-wide personal data mapping and audit</span><span class="card-tags">UU PDP, GDPR, audit</span></span>
+                </button>
+                <button class="card" type="button" data-project="detail-drtest" data-tags="governance">
+                    <span class="cover" aria-hidden="true">DR &amp; backup testing</span>
+                    <span class="card-body"><span class="card-context">Bukalapak</span><span class="card-title">Disaster recovery and backup readiness testing</span><span class="card-tags">Business continuity, incident response</span></span>
+                </button>
+                <button class="card" type="button" data-project="detail-project4" data-tags="engineering">
+                    <span class="card-media"><img src="images/projects/project4.png" alt="" loading="lazy"></span>
+                    <span class="card-body"><span class="card-title">Web scraping Indonesian postal code data</span><span class="card-tags">Python, web scraping, ETL, BigQuery</span></span>
+                </button>
+                <button class="card" type="button" data-project="detail-project1" data-tags="ml analytics">
+                    <span class="card-media"><img src="images/projects/project1.jpg" alt="" loading="lazy"></span>
+                    <span class="card-body"><span class="card-context">Data Science Indonesia</span><span class="card-title">Sentiment analysis of public responses to Semarang City Health Department</span><span class="card-tags">NLP, web scraping, Python, Streamlit</span></span>
+                </button>
+                <button class="card" type="button" data-project="detail-project3" data-tags="ml">
+                    <span class="card-media"><img src="images/projects/project3.jpg" alt="" loading="lazy"></span>
+                    <span class="card-body"><span class="card-context">Bangkit Academy capstone</span><span class="card-title">AGROSTOCK: fruit freshness detection with a CNN</span><span class="card-tags">Machine learning, TensorFlow, Python</span></span>
+                </button>
+                <button class="card" type="button" data-project="detail-project2" data-tags="ml">
+                    <span class="card-media"><img src="images/projects/project2.png" alt="" loading="lazy"></span>
+                    <span class="card-body"><span class="card-context">Digital Talent Scholarship</span><span class="card-title">COVID-19 detection from X-ray images</span><span class="card-tags">Machine learning, CNN, Python</span></span>
+                </button>
+                <button class="card" type="button" data-project="detail-project" data-tags="analytics automation engineering governance">
+                    <span class="card-media"><img src="images/projects/other_projects.jpg" alt="" loading="lazy"></span>
+                    <span class="card-body"><span class="card-title">Other work: analytics and governance at scale</span><span class="card-tags">Pipelines, 70+ Looker dashboards, RBAC, data quality</span></span>
+                </button>
             </div>
+            <p class="grid-status" id="work-grid-status" role="status" aria-live="polite"></p>
         </section>
-    </main>
 
-    <footer>
-        <p>&copy; <span id="currentYear"></span> Javas Alfreda Belva Yoga Pratama. All Rights Reserved.</p>
-        <p>
-            <a href="https://wa.me/6285878513900" target="_blank">WhatsApp</a> |
-            <a href="mailto:javasalfreda@gmail.com" target="_blank">Email</a> |
-            <a href="https://www.linkedin.com/in/javasalfredabyp/" target="_blank">LinkedIn</a> |
-            <a href="https://www.instagram.com/javasalfreda_byp/" target="_blank">Instagram</a> |
-            <a href="https://github.com/javasalfreda/" target="_blank">GitHub</a>
-        </p>
-    </footer>
-    <script>
-        document.getElementById("currentYear").textContent = new Date().getFullYear();
-    </script>
-    <script>
-        document.addEventListener('DOMContentLoaded', function () {
-            // --- Tab Functionality ---
-            const tabs = document.querySelectorAll('.tab-link');
-            const tabContents = document.querySelectorAll('.tab-content');
-            
-            function activateTab(tabId) {
-                let targetTabButton = null;
-                let targetTabContent = null;
+        <section class="tab-panel" id="dashboard-projects" role="tabpanel" aria-labelledby="tab-dash" hidden>
+            <div class="filters" role="group" aria-label="Filter dashboards" data-filter-for="dash-grid" data-noun="dashboards">
+                <button class="filter" type="button" data-filter="all" aria-pressed="true">All</button>
+                <button class="filter" type="button" data-filter="looker" aria-pressed="false">Looker</button>
+                <button class="filter" type="button" data-filter="snowsight" aria-pressed="false">Snowsight</button>
+                <button class="filter" type="button" data-filter="tableau" aria-pressed="false">Tableau</button>
+            </div>
+            <div class="project-grid" id="dash-grid">
+                <button class="card" type="button" data-lightbox data-caption="Monitoring service performance (Looker)" data-tags="looker">
+                    <span class="card-media"><img src="images/projects/dashboard8.png" alt="Monitoring service performance dashboard" loading="lazy"></span>
+                    <span class="card-body"><span class="card-title">Monitoring service performance</span><span class="card-tags">Looker</span></span>
+                </button>
+                <button class="card" type="button" data-lightbox data-caption="User activity monitoring (Looker)" data-tags="looker">
+                    <span class="card-media"><img src="images/projects/dashboard7.png" alt="User activity monitoring dashboard" loading="lazy"></span>
+                    <span class="card-body"><span class="card-title">User activity monitoring</span><span class="card-tags">Looker</span></span>
+                </button>
+                <button class="card" type="button" data-lightbox data-caption="Pertamina onboarding performance (Snowsight)" data-tags="snowsight">
+                    <span class="card-media"><img src="images/projects/dashboard6.png" alt="Pertamina onboarding performance dashboard" loading="lazy"></span>
+                    <span class="card-body"><span class="card-title">Pertamina onboarding performance</span><span class="card-tags">Snowsight</span></span>
+                </button>
+                <button class="card" type="button" data-lightbox data-caption="Pertamina e-voucher performance (Snowsight)" data-tags="snowsight">
+                    <span class="card-media"><img src="images/projects/dashboard5.png" alt="Pertamina e-voucher performance dashboard" loading="lazy"></span>
+                    <span class="card-body"><span class="card-title">Pertamina e-voucher performance</span><span class="card-tags">Snowsight</span></span>
+                </button>
+                <button class="card" type="button" data-lightbox data-caption="eKYC submission journey (Looker)" data-tags="looker">
+                    <span class="card-media"><img src="images/projects/dashboard4.png" alt="eKYC submission journey dashboard" loading="lazy"></span>
+                    <span class="card-body"><span class="card-title">eKYC submission journey</span><span class="card-tags">Looker</span></span>
+                </button>
+                <button class="card" type="button" data-lightbox data-caption="Monitoring user deduction (Looker)" data-tags="looker">
+                    <span class="card-media"><img src="images/projects/dashboard3.png" alt="Monitoring user deduction dashboard" loading="lazy"></span>
+                    <span class="card-body"><span class="card-title">Monitoring user deduction</span><span class="card-tags">Looker</span></span>
+                </button>
+                <button class="card" type="button" data-lightbox data-caption="Disbursement performance (Looker)" data-tags="looker">
+                    <span class="card-media"><img src="images/projects/dashboard2.png" alt="Disbursement performance dashboard" loading="lazy"></span>
+                    <span class="card-body"><span class="card-title">Disbursement performance</span><span class="card-tags">Looker</span></span>
+                </button>
+                <button class="card" type="button" data-lightbox data-caption="Indonesia COVID-19 monitoring (Tableau)" data-tags="tableau">
+                    <span class="card-media"><img src="images/projects/dashboard1.png" alt="Indonesia COVID-19 monitoring dashboard" loading="lazy"></span>
+                    <span class="card-body"><span class="card-title">Indonesia COVID-19 monitoring</span><span class="card-tags">Tableau</span></span>
+                </button>
+            </div>
+            <p class="grid-status" id="dash-grid-status" role="status" aria-live="polite"></p>
+        </section>
+    </div>
 
-                tabs.forEach(item => {
-                    item.classList.remove('active');
-                    if (item.getAttribute('data-tab') === tabId) {
-                        targetTabButton = item;
-                    }
-                });
-                tabContents.forEach(content => {
-                    content.classList.remove('active');
-                    if (content.id === tabId) {
-                        targetTabContent = content;
-                    }
-                });
+    <!-- Project write-ups. They open in the dialog below; ids keep old links like #detail-project12 working. -->
+    <div class="project-details" hidden>
 
-                if (targetTabButton && targetTabContent) {
-                    targetTabButton.classList.add('active');
-                    targetTabContent.classList.add('active');
+        <article id="detail-dwh-euromedica">
+            <div class="detail">
+                <p class="detail-context">Euromedica Group, Data &amp; Marketing Analyst</p>
+                <h2>Centralized data warehouse and marketing ROI analytics</h2>
+                <ul class="chips"><li class="chip chip-soft">Data warehouse</li><li class="chip chip-soft">ETL</li><li class="chip chip-soft">Marketing analytics</li><li class="chip chip-soft">Revenue attribution</li></ul>
+                <div class="detail-text">
+                    <h3>Overview</h3>
+                    <p>Company data sat in separate ERP systems, CRM tools and spreadsheets. I designed the foundation to bring it into one place, then used it to measure which marketing campaigns actually drove growth.</p>
+                    <h3>What I did</h3>
+                    <ul>
+                        <li>Designed the data architecture and end-to-end integration workflows that consolidate ERP, CRM and spreadsheet data into a central data warehouse.</li>
+                        <li>Evaluated multi-channel campaign performance by tracking conversion funnels, customer acquisition efficiency and revenue attribution.</li>
+                        <li>Delivered insights and audience segmentation recommendations to marketing and commercial leadership.</li>
+                    </ul>
+                    <h3>Outcome</h3>
+                    <p>A single source of truth for company-wide analytics, and recommendations that let leadership move budget toward the channels that performed best.</p>
+                </div>
+            </div>
+        </article>
 
-                    if (tabId === 'work-projects') {
-                        const workProjectSummaryGrid = document.querySelector('#work-projects .work-project-summary-grid');
-                        const detailedProjectsContainer = document.querySelector('#work-projects .detailed-projects-container');
-                        const detailedProjectViews = document.querySelectorAll('#work-projects .project-item-detailed-view');
-                        if (workProjectSummaryGrid && detailedProjectsContainer) {
-                            detailedProjectsContainer.style.display = 'none';
-                            detailedProjectViews.forEach(view => view.style.display = 'none');
-                            workProjectSummaryGrid.style.display = 'grid'; 
-                        }
-                    }
-                    
-                    const activeFilterContainer = targetTabContent.querySelector('.filter-container');
-                    if (activeFilterContainer) {
-                        const allFilterButton = activeFilterContainer.querySelector('.filter-btn[data-filter="all"]');
-                        if (allFilterButton) {
-                            if (!allFilterButton.classList.contains('active')) {
-                                allFilterButton.click(); 
-                            } else {
-                                const gridId = (activeFilterContainer.id === 'work-project-filters') ? 
-                                            '#work-projects .work-project-summary-grid' : 
-                                            '#dashboard-projects .dashboard-grid';
-                                const itemsToFilter = document.querySelector(gridId).children;
-                                for (let item of itemsToFilter) {
-                                    item.style.display = ''; 
-                                }
-                            }
-                        } else {
-                            const itemsToFilter = targetTabContent.querySelectorAll('.summary-card, .dashboard-card');
-                            itemsToFilter.forEach(item => item.style.display = ''); 
-                        }
-                    }
+        <article id="detail-project7">
+            <div class="detail">
+                <p class="detail-context">Bukalapak, Business Assurance</p>
+                <h2>Automated fraud checking system</h2>
+                <ul class="chips"><li class="chip chip-soft">Automation</li><li class="chip chip-soft">Fraud analysis</li><li class="chip chip-soft">BigQuery</li><li class="chip chip-soft">Python</li><li class="chip chip-soft">Airflow</li><li class="chip chip-soft">Docker</li><li class="chip chip-soft">Pub/Sub</li><li class="chip chip-soft">GitLab</li><li class="chip chip-soft">Looker Studio</li></ul>
+                <div class="detail-media">
+                    <button type="button" data-lightbox><img src="images/projects/project7.jpg" alt="Fraud checking system overview" loading="lazy"></button>
+                </div>
+                <div class="detail-text">
+                    <h3>Overview</h3>
+                    <p>Fraud checks at Bukalapak relied on manual verification. I designed and automated 36 fraud-monitoring workflows to make detection faster and more accurate and to reduce losses from fraudulent transactions.</p>
+                    <h3>What I did</h3>
+                    <ul>
+                        <li><strong>Needs analysis:</strong> worked with product and related teams to understand the existing processes.</li>
+                        <li><strong>System design:</strong> combined spreadsheets, BigQuery, Python, GitLab and Looker Studio, orchestrated with Pub/Sub, Docker and Airflow.</li>
+                        <li><strong>Implementation:</strong> automated data processing in BigQuery, applied fraud detection logic in Python and visualized results in Looker Studio for real-time monitoring.</li>
+                        <li><strong>Optimization:</strong> tuned the system to handle large data volumes efficiently.</li>
+                        <li><strong>Validation and documentation:</strong> tested for accuracy and reliability, and documented everything in Confluence.</li>
+                    </ul>
+                    <h3>Outcome</h3>
+                    <p>36 automated workflows that cut manual verification time by up to 90%, with accurate real-time reporting and faster anomaly detection.</p>
+                </div>
+            </div>
+        </article>
 
+        <article id="detail-project11">
+            <div class="detail">
+                <p class="detail-context">LinkAja</p>
+                <h2>BigQuery approval management</h2>
+                <ul class="chips"><li class="chip chip-soft">BigQuery</li><li class="chip chip-soft">GitLab CI/CD</li><li class="chip chip-soft">Data governance</li><li class="chip chip-soft">Audit logging</li></ul>
+                <div class="detail-media">
+                    <button type="button" data-lightbox><img src="images/projects/project11.png" alt="BigQuery and GitLab framework" loading="lazy"></button>
+                    <div class="detail-gallery">
+                        <button type="button" data-lightbox><img src="images/projects/project11_detail1.png" alt="BigQuery approval flow, detail 1" loading="lazy"></button>
+                        <button type="button" data-lightbox><img src="images/projects/project11_detail2.png" alt="BigQuery approval flow, detail 2" loading="lazy"></button>
+                    </div>
+                </div>
+                <div class="detail-text">
+                    <h3>Overview</h3>
+                    <p>A framework that connects BigQuery with GitLab (the BigQuery&ndash;GitLab Repository Framework on my CV) to bring version control, peer review and stronger governance to SQL scripts and data models. Every change is tracked, and high-risk commands such as <code>DROP</code>, <code>DELETE</code> and <code>UPDATE</code> can&rsquo;t run without approval.</p>
+                    <h3>What I did</h3>
+                    <ul>
+                        <li>Integrated GitLab CI/CD with the BigQuery environment.</li>
+                        <li>Set up peer review for SQL queries and schema updates.</li>
+                        <li>Automated deployments to production behind approval gates.</li>
+                        <li>Implemented an audit system that logs all query activity in BigQuery.</li>
+                        <li>Kept version history and rollback for queries.</li>
+                    </ul>
+                    <h3>Outcome</h3>
+                    <p>Safer production deployments, full query auditing, and much lower risk of destructive changes thanks to strict approvals and transparent reviews across the data team.</p>
+                </div>
+            </div>
+        </article>
 
-                } else if (tabs.length > 0 && tabContents.length > 0) {
-                    if (!document.querySelector('.tab-link.active')) {
-                        tabs[0].classList.add('active');
-                        const firstTabId = tabs[0].getAttribute('data-tab');
-                        document.getElementById(firstTabId).classList.add('active');
-                        const firstTabContent = document.getElementById(firstTabId);
-                        const firstTabFilterContainer = firstTabContent.querySelector('.filter-container');
-                        if (firstTabFilterContainer) {
-                             const allFilterButton = firstTabFilterContainer.querySelector('.filter-btn[data-filter="all"]');
-                             if (allFilterButton && !allFilterButton.classList.contains('active')) allFilterButton.click();
-                        }
-                    }
-                }
-            }
+        <article id="detail-project9">
+            <div class="detail">
+                <p class="detail-context">LinkAja</p>
+                <h2>Promo affinity analysis</h2>
+                <ul class="chips"><li class="chip chip-soft">BigQuery</li><li class="chip chip-soft">Excel</li><li class="chip chip-soft">Looker</li><li class="chip chip-soft">Confluence</li><li class="chip chip-soft">Segmentation</li></ul>
+                <div class="detail-media">
+                    <button type="button" data-lightbox><img src="images/projects/project9.png" alt="Promo affinity dashboard" loading="lazy"></button>
+                </div>
+                <div class="detail-text">
+                    <h3>Overview</h3>
+                    <p>Analysis of user behaviour, preferences and products to sharpen targeted promotions at LinkAja, with the goal of better engagement and higher conversion.</p>
+                    <h3>What I did</h3>
+                    <ul>
+                        <li><strong>Data assessment:</strong> checked the related services to make sure the data needed was available and fit the business need.</li>
+                        <li><strong>Analysis:</strong> aggregated and analyzed transaction data in BigQuery to find user affinity patterns.</li>
+                        <li><strong>Segmentation:</strong> built dynamic user segments from purchase behaviour and engagement levels.</li>
+                        <li><strong>Visualization:</strong> created real-time Looker dashboards to monitor promo performance and engagement.</li>
+                        <li><strong>Documentation:</strong> kept detailed records in Confluence for other teams.</li>
+                    </ul>
+                    <h3>Outcome</h3>
+                    <p>More accurate targeting, better engagement and more effective promotions, backed by precise segments and real-time monitoring.</p>
+                </div>
+            </div>
+        </article>
 
-            tabs.forEach(tab => {
-                tab.addEventListener('click', () => {
-                    const targetContentId = tab.getAttribute('data-tab');
-                    activateTab(targetContentId);
-                    if (history.pushState) {
-                        history.pushState(null, null, '#' + targetContentId);
-                    } else {
-                        window.location.hash = '#' + targetContentId;
-                    }
-                });
-            });
+        <article id="detail-project8">
+            <div class="detail">
+                <p class="detail-context">LinkAja</p>
+                <h2>Automated user flagging system</h2>
+                <ul class="chips"><li class="chip chip-soft">Automation</li><li class="chip chip-soft">BigQuery</li><li class="chip chip-soft">Airflow</li><li class="chip chip-soft">GitLab</li><li class="chip chip-soft">Looker</li></ul>
+                <div class="detail-media">
+                    <button type="button" data-lightbox><img src="images/projects/project8.png" alt="Flagging system flow" loading="lazy"></button>
+                    <div class="detail-gallery">
+                        <button type="button" data-lightbox><img src="images/projects/project8_detail1.png" alt="Flagging system, detail 1" loading="lazy"></button>
+                        <button type="button" data-lightbox><img src="images/projects/project8_detail2.png" alt="Flagging system, detail 2" loading="lazy"></button>
+                    </div>
+                </div>
+                <div class="detail-text">
+                    <h3>Overview</h3>
+                    <p>An automated system in the LinkAja app that separates whitelisted and blacklisted users for follow-up actions such as promotion flagging, targeted disbursement and new-feature targeting, replacing a manual process.</p>
+                    <h3>What I did</h3>
+                    <ul>
+                        <li>Worked with the relevant teams to assess data needs.</li>
+                        <li>Found source tables in BigQuery, built temporary tables for non-BigQuery data and developed the procedures.</li>
+                        <li>Automated the whole process with Airflow.</li>
+                        <li>Set up real-time monitoring in Looker.</li>
+                        <li>Validated accuracy and documented the system in Confluence.</li>
+                    </ul>
+                    <h3>Outcome</h3>
+                    <p>Nearly all manual work removed, with accurate real-time reporting.</p>
+                </div>
+            </div>
+        </article>
 
-            function handleHashChange() {
-                if (window.location.hash) {
-                    const hash = window.location.hash.substring(1);
-                    const elementToActivate = document.getElementById(hash);
-                    if (elementToActivate && elementToActivate.classList.contains('tab-content')) {
-                        activateTab(hash);
-                    } else if (elementToActivate && elementToActivate.classList.contains('project-item-detailed-view')) {
-                        activateTab('work-projects'); 
+        <article id="detail-service-monitoring">
+            <div class="detail">
+                <p class="detail-context">LinkAja, Senior Product Analytics</p>
+                <h2>Service performance monitoring system</h2>
+                <ul class="chips"><li class="chip chip-soft">BigQuery</li><li class="chip chip-soft">Snowflake</li><li class="chip chip-soft">Looker</li><li class="chip chip-soft">Redash</li><li class="chip chip-soft">Streamlit</li></ul>
+                <div class="detail-media">
+                    <button type="button" data-lightbox><img src="images/projects/dashboard8.png" alt="Service performance monitoring dashboard in Looker" loading="lazy"></button>
+                </div>
+                <div class="detail-text">
+                    <h3>Overview</h3>
+                    <p>Dashboards that track the performance of LinkAja services in real time, built on data warehouses and datamarts in BigQuery and Snowflake.</p>
+                    <h3>What I did</h3>
+                    <ul>
+                        <li>Assessed services before their data went into BigQuery, to make sure it was available and complete.</li>
+                        <li>Designed the warehouses and datamarts behind the monitoring.</li>
+                        <li>Built interactive monitoring dashboards in Looker, Redash and Streamlit.</li>
+                    </ul>
+                </div>
+            </div>
+        </article>
 
-                        setTimeout(() => {
-                            const workProjectSummaryGrid = document.querySelector('#work-projects .work-project-summary-grid');
-                            const detailedProjectsContainer = document.querySelector('#work-projects .detailed-projects-container');
-                            const detailedProjectViews = document.querySelectorAll('#work-projects .project-item-detailed-view');
+        <article id="detail-project12">
+            <div class="detail">
+                <h2>Streamlit dashboard on Snowflake</h2>
+                <ul class="chips"><li class="chip chip-soft">Streamlit</li><li class="chip chip-soft">Snowflake</li><li class="chip chip-soft">Python</li><li class="chip chip-soft">Data visualization</li></ul>
+                <div class="detail-media">
+                    <button type="button" data-lightbox><img src="images/projects/project12.png" alt="Streamlit dashboard on Snowflake" loading="lazy"></button>
+                    <div class="detail-gallery">
+                        <button type="button" data-lightbox><img src="images/projects/project12_detail1.png" alt="Streamlit dashboard, detail 1" loading="lazy"></button>
+                        <button type="button" data-lightbox><img src="images/projects/project12_detail2.png" alt="Streamlit dashboard, detail 2" loading="lazy"></button>
+                    </div>
+                </div>
+                <div class="detail-text">
+                    <h3>Overview</h3>
+                    <p>A custom dashboard built with Streamlit on top of Snowflake, so business users and analysts can explore data straight from the warehouse.</p>
+                    <h3>What I did</h3>
+                    <ul>
+                        <li>Connected the Streamlit app to the Snowflake warehouse.</li>
+                        <li>Designed dashboards with interactive filters, charts and metrics.</li>
+                        <li>Optimized queries for real-time visualization.</li>
+                        <li>Deployed the dashboard for the team and stakeholders.</li>
+                    </ul>
+                    <h3>Outcome</h3>
+                    <p>An interactive, easy-to-use dashboard that combines Snowflake&rsquo;s warehouse performance with Streamlit&rsquo;s flexibility.</p>
+                </div>
+            </div>
+        </article>
 
-                            if (workProjectSummaryGrid && detailedProjectsContainer && elementToActivate) {
-                                workProjectSummaryGrid.style.display = 'none';
-                                detailedProjectsContainer.style.display = 'block';
-                                detailedProjectViews.forEach(view => {
-                                    view.style.display = (view.id === hash) ? 'flex' : 'none';
-                                });
-                            }
-                        }, 0); 
-                    }
-                } else {
-                    if (tabs.length > 0 && !document.querySelector('.tab-link.active')) {
-                         activateTab(tabs[0].getAttribute('data-tab'));
-                    }
-                }
-            }
-            
-            window.addEventListener('hashchange', handleHashChange, false);
+        <article id="detail-project13">
+            <div class="detail">
+                <p class="detail-context">Personal project</p>
+                <h2>FinFlow AI: automated personal cashflow system</h2>
+                <ul class="chips"><li class="chip chip-soft">n8n</li><li class="chip chip-soft">AI</li><li class="chip chip-soft">Telegram bot</li><li class="chip chip-soft">Google Sheets</li><li class="chip chip-soft">Python</li><li class="chip chip-soft">Looker Studio</li></ul>
+                <div class="detail-media">
+                    <button type="button" data-lightbox><img src="images/projects/project13.png" alt="FinFlow AI workflow in n8n" loading="lazy"></button>
+                    <div class="detail-gallery">
+                        <button type="button" data-lightbox><img src="images/projects/project13_detail1.png" alt="FinFlow AI, detail 1" loading="lazy"></button>
+                        <button type="button" data-lightbox><img src="images/projects/project13_detail2.png" alt="FinFlow AI, detail 2" loading="lazy"></button>
+                        <button type="button" data-lightbox><img src="images/projects/project13_detail3.png" alt="FinFlow AI, detail 3" loading="lazy"></button>
+                        <button type="button" data-lightbox><img src="images/projects/project13_detail4.png" alt="FinFlow AI, detail 4" loading="lazy"></button>
+                    </div>
+                </div>
+                <div class="detail-text">
+                    <h3>Overview</h3>
+                    <p>An n8n workflow that tracks income and expenses from several sources automatically. It reads receipts with AI, parses financial notifications from Gmail, accepts manual entries through a Telegram bot, stores everything in Google Sheets and visualizes it in Looker Studio. An AI assistant in Telegram analyzes spending patterns and gives personal advice.</p>
+                    <h3>What I did</h3>
+                    <ul>
+                        <li>Built three entry points in n8n: receipt scanning and OCR with AI, Gmail transaction notifications, and manual input through Telegram.</li>
+                        <li>Cleaned and structured the extracted data.</li>
+                        <li>Stored all transactions in Google Sheets as the central data source.</li>
+                        <li>Connected Looker Studio for dashboards and insights.</li>
+                        <li>Added an AI assistant in Telegram for real-time financial questions and spending advice.</li>
+                    </ul>
+                    <h3>Outcome</h3>
+                    <p>Far less manual bookkeeping, one place for cashflow data from every source, and budgeting suggestions based on real spending history.</p>
+                </div>
+            </div>
+        </article>
 
+        <article id="detail-project15">
+            <div class="detail">
+                <p class="detail-context">Personal project</p>
+                <h2>StockVast AI: smart insights for stocks and BTC</h2>
+                <ul class="chips"><li class="chip chip-soft">AI</li><li class="chip chip-soft">Automation</li><li class="chip chip-soft">Spreadsheet</li><li class="chip chip-soft">Looker</li></ul>
+                <div class="detail-media">
+                    <button type="button" data-lightbox><img src="images/projects/project15.png" alt="StockVast AI workflow" loading="lazy"></button>
+                </div>
+                <div class="detail-text">
+                    <p>An AI-assisted workflow that produces insights on stocks and Bitcoin.</p>
+                    <p class="detail-note">A full write-up of this project is coming soon.</p>
+                </div>
+            </div>
+        </article>
 
-            const summaryCards = document.querySelectorAll('#work-projects .summary-card');
-            const workProjectSummaryGrid = document.querySelector('#work-projects .work-project-summary-grid');
-            const detailedProjectsContainer = document.querySelector('#work-projects .detailed-projects-container');
-            const detailedProjectViews = document.querySelectorAll('#work-projects .project-item-detailed-view');
-            const backToGridButtons = document.querySelectorAll('#work-projects .back-to-grid-btn');
+        <article id="detail-project14">
+            <div class="detail">
+                <p class="detail-context">Personal project</p>
+                <h2>ViVast AI: short video generator</h2>
+                <ul class="chips"><li class="chip chip-soft">AI</li><li class="chip chip-soft">Automation</li></ul>
+                <div class="detail-media">
+                    <button type="button" data-lightbox><img src="images/projects/project14.png" alt="ViVast AI workflow" loading="lazy"></button>
+                </div>
+                <div class="detail-text">
+                    <p>An AI workflow that generates short videos.</p>
+                    <p class="detail-note">A full write-up of this project is coming soon.</p>
+                </div>
+            </div>
+        </article>
 
-            if (workProjectSummaryGrid && detailedProjectsContainer) {
-                summaryCards.forEach(card => {
-                    card.addEventListener('click', function() {
-                        const targetId = this.getAttribute('data-target');
-                        workProjectSummaryGrid.style.display = 'none';
-                        detailedProjectsContainer.style.display = 'block';
-                        detailedProjectViews.forEach(view => {
-                            view.style.display = (view.id === targetId) ? 'flex' : 'none';
-                        });
-                        if (history.pushState) {
-                            history.pushState(null, null, '#' + targetId);
-                        } else {
-                            window.location.hash = '#' + targetId;
-                        }
-                    });
-                });
+        <article id="detail-project10">
+            <div class="detail">
+                <p class="detail-context">Personal project</p>
+                <h2>DBGemmy: dummy database generator</h2>
+                <ul class="chips"><li class="chip chip-soft">Gemini API</li><li class="chip chip-soft">Python</li><li class="chip chip-soft">Web development</li></ul>
+                <div class="detail-media">
+                    <button type="button" data-lightbox><img src="images/projects/project10.png" alt="DBGemmy web app" loading="lazy"></button>
+                    <div class="detail-gallery">
+                        <button type="button" data-lightbox><img src="images/projects/project10_detail1.png" alt="DBGemmy, detail 1" loading="lazy"></button>
+                        <button type="button" data-lightbox><img src="images/projects/project10_detail2.png" alt="DBGemmy, detail 2" loading="lazy"></button>
+                        <button type="button" data-lightbox><img src="images/projects/project10_detail3.png" alt="DBGemmy, detail 3" loading="lazy"></button>
+                    </div>
+                </div>
+                <div class="detail-text">
+                    <h3>Overview</h3>
+                    <p>An AI-powered web app that generates realistic dummy databases with the Gemini API, so developers and analysts can quickly get sample tables for testing, prototyping and demos.</p>
+                    <h3>What I did</h3>
+                    <ul>
+                        <li><strong>Needs analysis:</strong> identified the need for customizable dummy data for development, testing and learning.</li>
+                        <li><strong>AI integration:</strong> combined Python with the Gemini API to generate varied, context-aware fields.</li>
+                        <li><strong>Web interface:</strong> built a simple interface for generating tables.</li>
+                        <li><strong>Dynamic input:</strong> let users define the context, column names, data types and number of rows.</li>
+                        <li><strong>Output:</strong> displays the generated table on the web, with CSV and Excel export planned.</li>
+                    </ul>
+                    <h3>Outcome</h3>
+                    <p>A practical dummy data generator that makes prototyping faster and test environments more realistic.</p>
+                </div>
+            </div>
+        </article>
 
-                backToGridButtons.forEach(button => {
-                    button.addEventListener('click', function() {
-                        detailedProjectsContainer.style.display = 'none';
-                        detailedProjectViews.forEach(view => view.style.display = 'none');
-                        workProjectSummaryGrid.style.display = 'grid';
-                        
-                        const workProjectsTabId = 'work-projects';
-                        if (history.pushState) {
-                            history.pushState(null, null, '#' + workProjectsTabId);
-                        } else {
-                            window.location.hash = '#' + workProjectsTabId;
-                        }
+        <article id="detail-project6">
+            <div class="detail">
+                <p class="detail-context">Bukalapak, Business Assurance</p>
+                <h2>Automated GCP hardening checks</h2>
+                <ul class="chips"><li class="chip chip-soft">Data security</li><li class="chip chip-soft">Automation</li><li class="chip chip-soft">Python</li><li class="chip chip-soft">GitLab CI/CD</li><li class="chip chip-soft">BigQuery</li></ul>
+                <div class="detail-media">
+                    <button type="button" data-lightbox><img src="images/projects/project6.jpg" alt="GCP hardening checking system" loading="lazy"></button>
+                </div>
+                <div class="detail-text">
+                    <h3>Overview</h3>
+                    <p>An automated security (hardening) checker for Bukalapak&rsquo;s Google Cloud Platform, to strengthen security and keep configurations compliant with internal policy and regulations such as UU PDP and GDPR.</p>
+                    <h3>What I did</h3>
+                    <ul>
+                        <li><strong>Needs analysis:</strong> worked with product, infrastructure and compliance teams to find security gaps and regulatory needs.</li>
+                        <li><strong>System design:</strong> designed a modular system that checks GCP configurations against security benchmarks and policies.</li>
+                        <li><strong>Implementation:</strong> built Python automation in GitLab CI/CD that scans and evaluates security settings continuously.</li>
+                        <li><strong>Optimization:</strong> improved performance with API batching, metadata caching in BigQuery and automated alerts and reports.</li>
+                        <li><strong>Validation and documentation:</strong> tested across environments with the security team and documented the rules and response procedures.</li>
+                    </ul>
+                    <h3>Outcome</h3>
+                    <p>Continuous security monitoring, earlier risk detection and better compliance across Bukalapak&rsquo;s GCP environment.</p>
+                </div>
+            </div>
+        </article>
 
-                        const activeWorkFilterButton = document.querySelector('#work-project-filters .filter-btn.active');
-                        if(activeWorkFilterButton) activeWorkFilterButton.click(); else document.querySelector('#work-project-filters .filter-btn[data-filter="all"]').click();
+        <article id="detail-dlp">
+            <div class="detail">
+                <p class="detail-context">Bukalapak, Business Assurance</p>
+                <h2>Email data loss prevention automation</h2>
+                <ul class="chips"><li class="chip chip-soft">Data security</li><li class="chip chip-soft">Data loss prevention</li><li class="chip chip-soft">Automation</li></ul>
+                <div class="detail-text">
+                    <h3>Overview</h3>
+                    <p>An automated email data loss prevention (DLP) system that detects, blocks and mitigates unauthorized data leakage.</p>
+                    <h3>Context</h3>
+                    <p>Part of the data governance framework I implemented at Bukalapak, alongside data classification, role-based access control and security incident SOPs aligned with ISO 27001, ISO 37001, GDPR and UU PDP.</p>
+                </div>
+            </div>
+        </article>
 
-                    });
-                });
-            }
+        <article id="detail-project5">
+            <div class="detail">
+                <p class="detail-context">Bukalapak, Tech Audit &amp; Compliance</p>
+                <h2>Tech annual risk assessment</h2>
+                <ul class="chips"><li class="chip chip-soft">Risk assessment</li><li class="chip chip-soft">Archer</li><li class="chip chip-soft">Spreadsheet</li><li class="chip chip-soft">Data security</li></ul>
+                <div class="detail-media">
+                    <button type="button" data-lightbox><img src="images/projects/project5.jpg" alt="Risk assessment dashboard in Archer" loading="lazy"></button>
+                </div>
+                <div class="detail-text">
+                    <h3>Overview</h3>
+                    <p>Annual technology risk assessments across 30+ tribes and 15+ business units of the Bukalapak group, including Buka Investasi Bersama, BukaSend &amp; Logistics, Lapak Gaming, Financing Marketplace and the Data Engineering team.</p>
+                    <h3>What I did</h3>
+                    <ul>
+                        <li>Led a structured risk assessment process with each business unit.</li>
+                        <li>Identified and analyzed technology risks using Archer&rsquo;s RSCA format.</li>
+                        <li>Developed mitigation strategies and documented them in the Archer dashboard.</li>
+                        <li>Followed up continuously on mitigation progress.</li>
+                    </ul>
+                    <h3>Outcome</h3>
+                    <p>A clear picture of technology risk across business units and effective mitigation plans, leading to more resilient systems, better compliance and stronger risk management.</p>
+                </div>
+            </div>
+        </article>
 
-            const filterContainers = document.querySelectorAll('.filter-container');
+        <article id="detail-pdmapping">
+            <div class="detail">
+                <p class="detail-context">Bukalapak, Tech Audit &amp; Compliance</p>
+                <h2>Company-wide personal data mapping and audit</h2>
+                <ul class="chips"><li class="chip chip-soft">UU PDP</li><li class="chip chip-soft">GDPR</li><li class="chip chip-soft">Data governance</li><li class="chip chip-soft">Audit</li></ul>
+                <div class="detail-text">
+                    <h3>Overview</h3>
+                    <p>Personal data mapping and compliance audits across 30+ tribes and 15+ business units of the Bukalapak holding company.</p>
+                    <h3>What I did</h3>
+                    <ul>
+                        <li>Mapped personal data and audited it against government regulations, industry security standards and internal policies.</li>
+                        <li>Delivered remediation roadmaps to close audit findings.</li>
+                        <li>Designed and delivered company-wide data privacy and cybersecurity training.</li>
+                    </ul>
+                </div>
+            </div>
+        </article>
 
-            filterContainers.forEach(container => {
-                const filterButtons = container.querySelectorAll('.filter-btn');
-                const gridId = (container.id === 'work-project-filters') ? 
-                               '#work-projects .work-project-summary-grid' : 
-                               '#dashboard-projects .dashboard-grid';
-                const itemsParent = document.querySelector(gridId);
-                if (!itemsParent) return; 
-                const itemsToFilter = itemsParent.children;
+        <article id="detail-drtest">
+            <div class="detail">
+                <p class="detail-context">Bukalapak, Tech Audit &amp; Compliance</p>
+                <h2>Disaster recovery and backup readiness testing</h2>
+                <ul class="chips"><li class="chip chip-soft">Business continuity</li><li class="chip chip-soft">Disaster recovery</li><li class="chip chip-soft">Backup &amp; restore</li></ul>
+                <div class="detail-text">
+                    <h3>Overview</h3>
+                    <p>Disaster recovery (DR) testing and backup &amp; restore validation to make sure systems could recover and stay resilient against cyber threats.</p>
+                    <h3>Context</h3>
+                    <p>Part of my security incident response work, together with incident investigations and root-cause remediation.</p>
+                </div>
+            </div>
+        </article>
 
+        <article id="detail-project4">
+            <div class="detail">
+                <h2>Web scraping Indonesian postal code data</h2>
+                <ul class="chips"><li class="chip chip-soft">Python</li><li class="chip chip-soft">Web scraping</li><li class="chip chip-soft">ETL</li><li class="chip chip-soft">BigQuery</li><li class="chip chip-soft">Looker</li></ul>
+                <div class="detail-media">
+                    <button type="button" data-lightbox><img src="images/projects/project4.png" alt="Postal code scraping script" loading="lazy"></button>
+                    <div class="detail-gallery">
+                        <button type="button" data-lightbox><img src="images/projects/project4_detail1.png" alt="Postal code data in BigQuery" loading="lazy"></button>
+                    </div>
+                </div>
+                <div class="detail-text">
+                    <h3>Overview</h3>
+                    <p>Automated collection of postal code data from the <a href="https://kodepos.posindonesia.co.id/" target="_blank" rel="noopener">Kodepos Indonesia website</a> to enrich geographic data (province, city, district, sub-district and postal code) used in business analysis.</p>
+                    <p>The data is collected by web scraping or API retrieval and loaded into tables in BigQuery, with a focus on efficiency, accuracy and fit with what users need.</p>
+                    <h3>Definition of ready</h3>
+                    <ul>
+                        <li>Scraping script written.</li>
+                        <li>Data scraped from the website.</li>
+                    </ul>
+                    <h3>Definition of done</h3>
+                    <ul>
+                        <li>Data synced and updated in the <code>geo_map</code> datamart.</li>
+                    </ul>
+                </div>
+            </div>
+        </article>
 
-                filterButtons.forEach(button => {
-                    button.addEventListener('click', function() {
-                        filterButtons.forEach(btn => btn.classList.remove('active'));
-                        this.classList.add('active');
+        <article id="detail-project1">
+            <div class="detail">
+                <p class="detail-context">Data Science Indonesia, Research Division</p>
+                <h2>Sentiment analysis of public responses to Semarang City Health Department</h2>
+                <ul class="chips"><li class="chip chip-soft">NLP</li><li class="chip chip-soft">Web scraping</li><li class="chip chip-soft">Machine learning</li><li class="chip chip-soft">Python</li><li class="chip chip-soft">Streamlit</li></ul>
+                <div class="detail-media">
+                    <button type="button" data-lightbox><img src="images/projects/project1.jpg" alt="Word cloud of Instagram comments" loading="lazy"></button>
+                    <div class="detail-gallery">
+                        <button type="button" data-lightbox><img src="images/projects/project1_detail1.jpg" alt="Sentiment analysis, detail 1" loading="lazy"></button>
+                        <button type="button" data-lightbox><img src="images/projects/project1_detail2.jpg" alt="Sentiment analysis, detail 2" loading="lazy"></button>
+                    </div>
+                </div>
+                <div class="detail-text">
+                    <h3>Overview</h3>
+                    <p>A study of public sentiment toward Semarang municipal government policies during the COVID-19 pandemic, based on comments on the Semarang City Health Department&rsquo;s Instagram posts.</p>
+                    <h3>What we did</h3>
+                    <ul>
+                        <li><strong>Data collection:</strong> scraped comments from Dinkes Semarang&rsquo;s Instagram posts, covering positive, negative and neutral sentiment.</li>
+                        <li><strong>Preprocessing:</strong> tokenization, stopword removal and stemming or lemmatization.</li>
+                        <li><strong>Modeling:</strong> built several classifiers using TF-IDF, Word2Vec, CNN, random forest, SVM and LSTM.</li>
+                        <li><strong>Evaluation:</strong> compared models on accuracy, precision, recall and F1-score, then fine-tuned them.</li>
+                        <li><strong>Deployment:</strong> served the models in Streamlit and Gradio to analyze new comments in real time.</li>
+                    </ul>
+                    <h3>Outcome</h3>
+                    <p>Models that show how the public perceives local health services, as input for evidence-based policy.</p>
+                    <div class="detail-links"><a class="btn btn-outline" href="https://github.com/datascienceid/project-sentiment-dkk-semarang" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg>View on GitHub</a></div>
+                </div>
+            </div>
+        </article>
 
-                        const filterValue = this.getAttribute('data-filter');
+        <article id="detail-project3">
+            <div class="detail">
+                <p class="detail-context">Bangkit Academy capstone</p>
+                <h2>AGROSTOCK: fruit freshness detection with a CNN</h2>
+                <ul class="chips"><li class="chip chip-soft">Machine learning</li><li class="chip chip-soft">CNN</li><li class="chip chip-soft">Python</li></ul>
+                <div class="detail-media">
+                    <button type="button" data-lightbox><img src="images/projects/project3.jpg" alt="AGROSTOCK app screens" loading="lazy"></button>
+                </div>
+                <div class="detail-text">
+                    <h3>Overview</h3>
+                    <p>A CNN image model that judges whether fruit is fresh enough to eat from its appearance, deployed in a mobile app.</p>
+                    <h3>What we did</h3>
+                    <ul>
+                        <li>Collected a labeled dataset of fruit images by freshness level.</li>
+                        <li>Resized, normalized and augmented images to improve quality and variety.</li>
+                        <li>Designed, trained and validated a CNN for image classification.</li>
+                        <li>Tuned hyperparameters to improve performance.</li>
+                        <li>Deployed the model in an app that detects fruit freshness quickly.</li>
+                    </ul>
+                    <div class="detail-links"><a class="btn btn-outline" href="https://github.com/kdanu/capstone" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg>View on GitHub</a></div>
+                </div>
+            </div>
+        </article>
 
-                        for (let item of itemsToFilter) {
-                            const itemTools = (item.getAttribute('data-tools') || '').toLowerCase().split(' ');
-                            
-                            const defaultDisplay = ''; 
+        <article id="detail-project2">
+            <div class="detail">
+                <p class="detail-context">Digital Talent Scholarship (Cisco)</p>
+                <h2>COVID-19 detection from X-ray images</h2>
+                <ul class="chips"><li class="chip chip-soft">Machine learning</li><li class="chip chip-soft">CNN</li><li class="chip chip-soft">Python</li></ul>
+                <div class="detail-media">
+                    <button type="button" data-lightbox><img src="images/projects/project2.png" alt="Chest X-ray images with model heatmaps" loading="lazy"></button>
+                </div>
+                <div class="detail-text">
+                    <h3>Overview</h3>
+                    <p>A CNN model that flags potential COVID-19 cases by analyzing patterns in chest X-ray images.</p>
+                    <h3>What I did</h3>
+                    <ul>
+                        <li>Gathered X-ray images of COVID-19 positive, negative, pneumonia and normal cases.</li>
+                        <li>Normalized pixel intensity and resized images for modeling.</li>
+                        <li>Built and trained a CNN to recognize COVID-19 patterns.</li>
+                        <li>Validated on unseen data and improved accuracy and generalization through tuning.</li>
+                    </ul>
+                </div>
+            </div>
+        </article>
 
-                            if (filterValue === 'all') {
-                                item.style.display = defaultDisplay; 
-                            } else if (filterValue.startsWith('others-')) {
-                                let isOther = true;
-                                const specificFilters = [];
-                                container.querySelectorAll('.filter-btn').forEach(btn => {
-                                    const btnFilter = btn.getAttribute('data-filter');
-                                    if(btnFilter !== 'all' && !btnFilter.startsWith('others-')) {
-                                        specificFilters.push(btnFilter);
-                                    }
-                                });
-                                for(const tool of itemTools){
-                                    if(specificFilters.includes(tool)){
-                                        isOther = false;
-                                        break;
-                                    }
-                                }
-                                item.style.display = isOther ? defaultDisplay : 'none';
+        <article id="detail-project">
+            <div class="detail">
+                <h2>Other work: analytics and governance at scale</h2>
+                <div class="detail-media">
+                    <button type="button" data-lightbox><img src="images/projects/other_projects_detail1.png" alt="Overview of other projects" loading="lazy"></button>
+                </div>
+                <div class="detail-text">
+                    <h3>Data pipelines and automation</h3>
+                    <p>Automated ingestion, transformation and merge-upsert processes in GCP and Snowflake, cutting manual work and keeping data fresh. Examples: onboarding and offboarding workflows for new pipelines, scheduled ingestion in Dataform and Cloud Composer, and merge-upsert scripts for Digipos and SPBU datasets.</p>
+                    <h3>Dashboards and Looker</h3>
+                    <p>Designed and maintained 70+ Looker dashboards for product, marketing and operations, with reusable LookML models for consistent metrics. Examples: transaction performance and retention dashboards, LookML metric reviews and BAU dashboards for stakeholders.</p>
+                    <h3>BigQuery development and data modeling</h3>
+                    <p>Improved data models and optimized complex SQL for scalability, and supported data marts for product and merchant analytics. Examples: partitioning and clustering, new warehouses and data marts, schema changes to procedures and debugging materialized views.</p>
+                    <h3>Data governance and access control</h3>
+                    <p>Implemented role-based access control across Snowflake and GCP in line with GDPR, UU PDP and internal standards. Examples: creating and managing all roles at LinkAja, reviewing privileges and standardizing request and approval procedures.</p>
+                    <h3>Documentation and process standards</h3>
+                    <p>Wrote and maintained documentation for workflows, repositories and SOPs, and defined the definition of ready and definition of done for data platform work. Examples: a Snowflake onboarding guide and SOP templates for data change management.</p>
+                    <h3>Data quality and validation</h3>
+                    <p>Designed a proof of concept for monitoring data quality across core datasets, with validation and deduplication checks and metrics for completeness and accuracy.</p>
+                    <h3>BAU and ad-hoc analysis</h3>
+                    <p>Ad-hoc analysis and daily monitoring for product and business teams, such as transaction extracts for JMTO and Digipos, SQL analysis for fraud monitoring, and daily and weekly executive reports.</p>
+                </div>
+            </div>
+        </article>
+    </div>
 
-                            } else {
-                                if (itemTools.includes(filterValue.toLowerCase())) {
-                                    item.style.display = defaultDisplay;
-                                } else {
-                                    item.style.display = 'none';
-                                }
-                            }
-                        }
-                    });
-                });
-            });
-            
-             handleHashChange(); // Panggil di akhir untuk memastikan state awal benar
-        });
-    </script>
-    <script>
-        const burgerMenu = document.getElementById('burgerMenu');
-        const mainNav = document.getElementById('mainNav');
+    <dialog class="project-dialog" id="project-dialog" aria-label="Project details">
+        <div class="dialog-bar">
+            <button class="dialog-close" type="button" data-close><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg>Close</button>
+        </div>
+        <div class="dialog-body"></div>
+    </dialog>
 
-        burgerMenu.addEventListener('click', () => {
-            mainNav.classList.toggle('active');
-            burgerMenu.classList.toggle('active');
-            const isExpanded = mainNav.classList.contains('active');
-            burgerMenu.setAttribute('aria-expanded', isExpanded);
-        });
-    </script>
+    <dialog class="lightbox" id="lightbox" aria-label="Image viewer">
+        <div class="lightbox-bar">
+            <p class="lightbox-caption"></p>
+            <button class="dialog-close" type="button" data-close><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg>Close</button>
+        </div>
+        <img alt="">
+    </dialog>
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <p>&copy; <span data-year>2026</span> Javas Alfreda Belva Yoga Pratama</p>
+        <ul class="footer-links" aria-label="Elsewhere">
+            <li><a href="mailto:javasalfreda@gmail.com">Email</a></li>
+            <li><a href="https://www.linkedin.com/in/javasalfredabyp/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://github.com/javasalfreda/" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://wa.me/6285878513900" target="_blank" rel="noopener">WhatsApp</a></li>
+            <li><a href="https://www.instagram.com/javasalfreda_byp/" target="_blank" rel="noopener">Instagram</a></li>
+        </ul>
+    </div>
+</footer>
 </body>
 </html>
