@@ -1,433 +1,223 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Other Activities - Portfolio Javas</title>
+    <title>Other activities | Javas Alfreda</title>
+    <meta name="description" content="Mentoring, speaking and community work by Javas Alfreda: 400+ mentees in data analytics, talks at campuses and meetups, and community programs.">
+    <meta name="theme-color" content="#F2F5F4">
+    <link rel="canonical" href="https://javasalfreda.github.io/portfolio/other_activities.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Other activities | Javas Alfreda">
+    <meta property="og:description" content="Mentoring, speaking and community work by Javas Alfreda: 400+ mentees in data analytics, talks at campuses and meetups, and community programs.">
+    <meta property="og:url" content="https://javasalfreda.github.io/portfolio/other_activities.html">
+    <meta property="og:image" content="https://javasalfreda.github.io/portfolio/images/foto-profil.jpg">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="preload" href="fonts/plus-jakarta-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/plus-jakarta-sans-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
 </head>
 <body>
-    <header>
-        <nav>
-            <div class="logo">
-                <a href="other_activities.html">Javas Alfreda</a>
-            </div>
-            <button class="burger-menu" id="burgerMenu" aria-label="Toggle navigation" aria-expanded="false">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </button>
-            <ul id="mainNav">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About Me</a></li>
-                <li><a href="projects.html">Projects</a></li>
-                <li><a href="other_activities.html" class="active">Other Activities</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+    <nav class="nav container" aria-label="Main">
+        <a class="brand" href="index.html"><svg class="brand-mark" viewBox="0 0 26 26" aria-hidden="true" focusable="false"><line x1="5" y1="5" x2="21" y2="5"/><line x1="5" y1="21" x2="21" y2="21"/><line x1="5" y1="5" x2="5" y2="21"/><line x1="21" y1="5" x2="21" y2="21"/><line x1="5" y1="5" x2="21" y2="21"/><line x1="21" y1="5" x2="5" y2="21"/><circle cx="5" cy="5" r="3.3"/><circle cx="21" cy="5" r="3.3" class="is-key"/><circle cx="5" cy="21" r="3.3"/><circle cx="21" cy="21" r="3.3"/></svg><span>Javas Alfreda</span></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+            <span class="nav-toggle-bars" aria-hidden="true"></span><span class="nav-toggle-label">Menu</span>
+        </button>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="other_activities.html" aria-current="page">Other activities</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+<main id="main">
+    <div class="container">
+        <header class="page-head">
+            <h1>Other activities</h1>
+            <p>Mentoring, speaking and community work outside my day job.</p>
+        </header>
 
-    <main class="container">
-        <section id="other-activities-page">
-            <h1>Other Activities</h1>
-            <p class="page-intro">
-                Here are some of my experiences in mentoring, speaking engagements, community involvement, and other activities outside of my main job.
-            </p>
+        <div class="tabs" role="tablist" aria-label="Activity types">
+            <button class="tab" role="tab" id="tab-mentoring" aria-controls="mentoring" aria-selected="true">Mentoring<span class="tab-count">5</span></button>
+            <button class="tab" role="tab" id="tab-speaking" aria-controls="speaking" aria-selected="false" tabindex="-1">Speaking<span class="tab-count">15</span></button>
+            <button class="tab" role="tab" id="tab-community" aria-controls="community" aria-selected="false" tabindex="-1">Community<span class="tab-count">6</span></button>
+        </div>
 
-            <div class="tabs-nav">
-                <button class="tab-link active" data-tab="mentoring">Mentoring</button>
-                <button class="tab-link" data-tab="speaking">Speaking</button>
-                <button class="tab-link" data-tab="community">Community</button>
-            </div>
-
-            <div id="mentoring" class="tab-content active">
-                <div class="mentoring-summary-section">
-                    <img src="images/foto-profil.jpg" alt="Javas Alfreda" class="mentoring-profile-pic">
-                    
-                    <div class="mentoring-badges">
-                        <div class="badge-item">
-                            <span class="badge-icon">[🏆]</span> 3+ Years of Experience
-                        </div>
-                        <div class="badge-item">
-                            <span class="badge-icon">[📊]</span> 400+ Mentees
-                        </div>
-                    </div>
-
-                    <p class="mentoring-stats-text">
-                        Specialized in data stacks and self-development, with the motto: “belajar santai tapi sampai” (learn at ease, but with purpose)
-                    </p>
-
-                    <div class="mentoring-soft-skills">
-                        <div class="soft-skill-item">
-                            <div class="soft-skill-icon-wrapper">
-                                <span class="soft-skill-icon">[✔️]</span>
-                            </div>
-                            <h4>Clear Communicator</h4>
-                            <p>100% connections agree</p>
-                        </div>
-                        <div class="soft-skill-item">
-                                <div class="soft-skill-icon-wrapper">
-                                <span class="soft-skill-icon">[💬]</span>
-                            </div>
-                            <h4>Interacts with newbies</h4>
-                            <p>80%+ connections are Entry Level</p>
-                        </div>
-                        <div class="soft-skill-item">
-                            <div class="soft-skill-icon-wrapper">
-                                <span class="soft-skill-icon">[⏱️]</span>
-                            </div>
-                            <h4>Perfect Presence</h4>
-                            <p>Prompt and highly responsive</p>
-                        </div>
-                    </div>
-
-                    <a href="https://wa.me/6285878513900?text=Nama%3A%0AAsal%3A%0AKeperluan%3A%0A%0AFrom%20Website" class="cta-button mentoring-cta">
-                        Book a Meeting Session <span class="external-link-icon">[↗️]</span>
-                    </a>
+        <section class="tab-panel" id="mentoring" role="tabpanel" aria-labelledby="tab-mentoring">
+            <div class="mentor-panel">
+                <img class="mentor-photo" src="images/foto-profil.jpg" alt="" width="960" height="1280">
+                <div>
+                    <blockquote>&ldquo;Belajar santai tapi sampai.&rdquo;<span>Learn at ease, but get there. My motto for mentoring in data and self-development.</span></blockquote>
+                    <ul class="mentor-stats">
+                        <li><strong>400+</strong>mentees</li>
+                        <li><strong>5</strong>programs</li>
+                        <li><strong>4+</strong>years of mentoring</li>
+                    </ul>
+                    <ul class="traits" aria-label="What mentees say">
+                        <li class="chip">Clear communicator, according to 100% of connections</li>
+                        <li class="chip">80%+ of connections are entry level</li>
+                        <li class="chip">Prompt and responsive</li>
+                    </ul>
                 </div>
-
-                <article class="activity-category">
-                    <h2>Mentoring Experience</h2>
-                    <div class="activity-item">
-                        <div class="activity-text-content">
-                            <h3>Smartpath</h3>
-                            <p class="activity-info"><strong>Role:</strong> Data Analyst Mentor</p>
-                            <p class="activity-info"><strong>Date:</strong> May 2024 - present</p>
-                            <div class="activity-description">
-                                <ul>
-                                    <li>Teach and assist mentees based on the curriculum, which includes: Fundamentals of Statistics, Spreadsheets & Excel, SQL, Python, Tableau, and Machine Learning.</li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div class="activity-image-slot">
-                            <img src="images/other_activities/mentoring5.jpg" alt="Mentoring Smartpath">
-                        </div>
-                    </div>
-                    <div class="activity-item">
-                        <div class="activity-text-content">
-                            <h3>Genesis Career</h3>
-                            <p class="activity-info"><strong>Role:</strong> Data Analytics Mentor</p>
-                            <p class="activity-info"><strong>Date:</strong> May 2025 - Jul 2025</p>
-                            <div class="activity-description">
-                                <ul>
-                                    <li>Teach and assist mentees based on the curriculum such as: Career Path & Recruitment Process, Essential Knowledge & Skills, Problem Solving with Real-World Cases, and Case Interview Simulation.</li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div class="activity-image-slot">
-                            <img src="images/other_activities/mentoring4.jpg" alt="Mentoring Genesis">
-                        </div>
-                    </div>
-                    <div class="activity-item">
-                        <div class="activity-text-content">
-                            <h3>Sekolah.Mu</h3>
-                            <p class="activity-info"><strong>Role:</strong> Data Analyst Mentor</p>
-                            <p class="activity-info"><strong>Date:</strong> Feb 2024 - Dec 2024</p>
-                            <div class="activity-description">
-                                <ul>
-                                    <li>Teach and assist mentees based on the curriculum such as: Fundamentals of Data Analysis, Spreadsheets, SQL, Python, Tableau, and Basic Machine Learning.</li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div class="activity-image-slot">
-                            <img src="images/other_activities/mentoring3.jpg" alt="Mentoring Sekolah.Mu">
-                        </div>
-                    </div>
-                    <div class="activity-item">
-                        <div class="activity-text-content">
-                            <h3>Fresh Graduate Academy - Digital Talent Scholarship</h3>
-                            <p class="activity-info"><strong>Role:</strong> Data Analyst Instructor</p>
-                            <p class="activity-info"><strong>Date:</strong> May 2024 - Jul 2024</p>
-                            <div class="activity-description">
-                                <p>Teach and assist mentees based on the curriculum such as: Fundamentals of Data Analytics, Spreadsheets, SQL, Python, R, and Tableau.</p>
-                            </div>
-                        </div>
-                        <div class="activity-image-slot">
-                            <img src="images/other_activities/mentoring2.jpg" alt="Mentoring FGA DTS">
-                        </div>
-                    </div>
-                    <div class="activity-item">
-                        <div class="activity-text-content">
-                            <h3>Bangkit Academy</h3>
-                            <p class="activity-info"><strong>Role:</strong> Machine Learning Instructor & Mentor</p>
-                            <p class="activity-info"><strong>Date:</strong> Feb 2022 - Jul 2022 and Jul 2023 - Apr 2024</p>
-                            <div class="activity-description">
-                                <p>Teach and assist mentees based on the curriculum such as: Python & GitHub, Deep Dive Into Data Analyst, Python IT Automation, Machine Learning (Supervised and Unsupervised Learning), TensorFlow, etc.</p>
-                            </div>
-                        </div>
-                        <div class="activity-image-slot">
-                            <img src="images/other_activities/mentoring1.jpg" alt="Mentoring Bangkit Academy">
-                        </div>
-                    </div>
-                    </article>
+                <a class="btn btn-primary" href="https://wa.me/6285878513900?text=Nama%3A%0AAsal%3A%0AKeperluan%3A%0A%0AFrom%20Website" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.3 7.6L3.5 20.5l1.4-4.6A8.5 8.5 0 1 1 20.5 11.5z"/></svg>Book a session on WhatsApp</a>
             </div>
 
-            <div id="speaking" class="tab-content">
-                <article class="activity-category">
-                    <h2>Speaking Activities</h2>
-                    
-                    <h3 class="speaking-section-subtitle">Speaking Highlights</h3>
-                    <div class="speaking-gallery">
-                        <img src="images/other_activities/speaking_highlight_1.jpg" alt="Speaking Highlight 1">
-                        <img src="images/other_activities/speaking_highlight_2.jpg" alt="Speaking Highlight 2">
-                        <img src="images/other_activities/speaking_highlight_3.jpg" alt="Speaking Highlight 3">
-                        <img src="images/other_activities/speaking_highlight_4.jpg" alt="Speaking Highlight 4">
-                        <img src="images/other_activities/speaking_highlight_5.jpg" alt="Speaking Highlight 5">
-                        <img src="images/other_activities/speaking_highlight_6.jpg" alt="Speaking Highlight 6">
-                        <img src="images/other_activities/speaking_highlight_7.jpg" alt="Speaking Highlight 7">
-                        <img src="images/other_activities/speaking_highlight_8.jpg" alt="Speaking Highlight 8">
-                        <img src="images/other_activities/speaking_highlight_9.jpg" alt="Speaking Highlight 9">
-                        <img src="images/other_activities/speaking_highlight_10.jpg" alt="Speaking Highlight 10">
-                    </div>
-
-                    <p>
-                        I've also had the opportunity to share knowledge at various events—ranging from data-related topics to personal development.
-                    </p>
-
-                    <div class="speaking-cards-grid">
-                        <a href="https://selular.id/2023/11/telkomsel-dan-data-science-indonesia-gelar-dsw-2023-hadirkan-30-pembicara/" class="speaking-card">
-                            <div class="speaking-card-icon">[🎙️]</div>
-                            <div class="speaking-card-details">
-                                <h4>Data Science Weekend</h4>
-                                <p>Data Science Indonesia</p>
-                            </div>
-                        </a>
-                        <a class="speaking-card">
-                            <div class="speaking-card-icon">[🎙️]</div>
-                            <div class="speaking-card-details">
-                                <h4>AMT FMIPA UNS</h4>
-                                <p>FMIPA UNS</p>
-                            </div>
-                        </a>
-                        <a class="speaking-card">
-                            <div class="speaking-card-icon">[🎙️]</div>
-                            <div class="speaking-card-details">
-                                <h4>Indonesia Youth Leadership School</h4>
-                                <p>KonCreate</p>
-                            </div>
-                        </a>
-                        <a class="speaking-card">
-                            <div class="speaking-card-icon">[🎙️]</div>
-                            <div class="speaking-card-details">
-                                <h4>KonCreate SkillFest</h4>
-                                <p>KonCreate</p>
-                            </div>
-                        </a>
-                        <a class="speaking-card">
-                            <div class="speaking-card-icon">[🎙️]</div>
-                            <div class="speaking-card-details">
-                                <h4>KonCreate Speech</h4>
-                                <p>KonCreate</p>
-                            </div>
-                        </a>
-                        <a href="https://unair.ac.id/hima-ekonomi-pembangunan-gelar-webinar-economics-creative/" class="speaking-card">
-                            <div class="speaking-card-icon">[🎙️]</div>
-                            <div class="speaking-card-details">
-                                <h4>Economics Creative Lab</h4>
-                                <p>HIMA Ekonomi Pembangunan Unair</p>
-                            </div>
-                        </a>
-                        <a class="speaking-card">
-                            <div class="speaking-card-icon">[🎙️]</div>
-                            <div class="speaking-card-details">
-                                <h4>Bangkit Talkit</h4>
-                                <p>Bangkit Academy</p>
-                            </div>
-                        </a>
-                        <a class="speaking-card">
-                            <div class="speaking-card-icon">[🎙️]</div>
-                            <div class="speaking-card-details">
-                                <h4>Talks with Datalks</h4>
-                                <p>BEM UNS</p>
-                            </div>
-                        </a>
-                        <a href="https://gdg.community.dev/events/details/google-gdg-semarang-presents-datadev-gdg-semarang/" class="speaking-card">
-                            <div class="speaking-card-icon">[🎙️]</div>
-                            <div class="speaking-card-details">
-                                <h4>DataDev GDG Semarang</h4>
-                                <p>Google Developer Groups Semarang</p>
-                            </div>
-                        </a>
-                        <a class="speaking-card">
-                            <div class="speaking-card-icon">[🎙️]</div>
-                            <div class="speaking-card-details">
-                                <h4>Dataplus Course</h4>
-                                <p>Datadotjpg</p>
-                            </div>
-                        </a>
-                        <a class="speaking-card">
-                            <div class="speaking-card-icon">[🎙️]</div>
-                            <div class="speaking-card-details">
-                                <h4>Fasilkom Talk #6</h4>
-                                <p>BEM Fasilkom UPN Veteran Jatim</p>
-                            </div>
-                        </a>
-                        <a class="speaking-card">
-                            <div class="speaking-card-icon">[🎙️]</div>
-                            <div class="speaking-card-details">
-                                <h4>R2R International Internship Unnes</h4>
-                                <p>AIESEC Semarang</p>
-                            </div>
-                        </a>
-                        <a class="speaking-card">
-                            <div class="speaking-card-icon">[🎙️]</div>
-                            <div class="speaking-card-details">
-                                <h4>Lead n Share</h4>
-                                <p>Rumah Kepemiminan</p>
-                            </div>
-                        </a>
-                        <a class="speaking-card">
-                            <div class="speaking-card-icon">[🎙️]</div>
-                            <div class="speaking-card-details">
-                                <h4>LKMMD FMIPA UNS</h4>
-                                <p>BEM FMIPA UNS</p>
-                            </div>
-                        </a>
-                        <a href="https://bem.farmasi.unej.ac.id/upgrading-asy-syifa-2022/" class="speaking-card">
-                            <div class="speaking-card-icon">[🎙️]</div>
-                            <div class="speaking-card-details">
-                                <h4>Upgrading UKKI Asy-Syifa</h4>
-                                <p>UKKI Asy-Syifa</p>
-                            </div>
-                        </a>
-                        </div>
-                </article>
-            </div>
-
-            <div id="community" class="tab-content">
-                <article class="activity-category">
-                    <h2>Community Involvement</h2>
-                    <div class="activity-item">
-                        <div class="activity-text-content">
-                            <h3>MDJ Digital Class</h3>
-                            <p class="activity-info"><strong>Role:</strong> Head of Program</p>
-                            <p class="activity-info"><strong>Date:</strong> Jul 2025 - present</p>
-                            <div class="activity-description">
-                                <p>Designed a program that delivers comprehensive digital skills training to empower participants with practical knowledge in technology, enhancing their capabilities for the digital era and fostering continuous learning and growth, specifically for Masa Depan Jakarta (MDJ) - Baznas scholarship recipients.</p>
-                            </div>
-                        </div>
-                        <div class="activity-image-slot">
-                            <img src="images/other_activities/community6.jpg" alt="MDJ Digital Class">
-                        </div>
-                    </div>
-                    <div class="activity-item">
-                        <div class="activity-text-content">
-                            <h3>Kopi Darat DSI</h3>
-                            <p class="activity-info"><strong>Role:</strong> Project Initiator</p>
-                            <p class="activity-info"><strong>Date:</strong> Jun 2025 - present</p>
-                            <div class="activity-description">
-                                <p>Designed a discussion-based program to strengthen connections among Data Science Indonesia (DSI) members and provide a platform for professionals to network and exchange insights on data industry developments.</p>
-                            </div>
-                        </div>
-                        <div class="activity-image-slot">
-                            <img src="images/other_activities/community5.jpg" alt="Kopi Darat DSI">
-                        </div>
-                    </div>
-                    <div class="activity-item">
-                        <div class="activity-text-content">
-                            <h3>KonCreate Speech</h3>
-                            <p class="activity-info"><strong>Role:</strong> Head of Program</p>
-                            <p class="activity-info"><strong>Date:</strong> Jun 2025 - present</p>
-                            <div class="activity-description">
-                                <p>Designed a program that provides a space for KonCreate members to share knowledge and experiences through presentations based on their expertise, interests, or current events.</p>
-                            </div>
-                        </div>
-                        <div class="activity-image-slot">
-                            <img src="images/other_activities/community4.jpg" alt="KonCreate Speech">
-                        </div>
-                    </div>
-                    <div class="activity-item">
-                        <div class="activity-text-content">
-                            <h3>Kampung Ramadhan Ar-Raudhah</h3>
-                            <p class="activity-info"><strong>Role:</strong> Committee Chair</p>
-                            <p class="activity-info"><strong>Date:</strong> Mar 2025</p>
-                            <div class="activity-description">
-                                <p>Designed a program focused on self-development and meaningful activities to engage in during Ramadhan.</p>
-                            </div>
-                        </div>
-                        <div class="activity-image-slot">
-                            <img src="images/other_activities/community3.jpg" alt="Kampung Ramadhan">
-                        </div>
-                    </div>
-                    <div class="activity-item">
-                        <div class="activity-text-content">
-                            <h3>Indonesia Youth Leadership School</h3>
-                            <p class="activity-info"><strong>Role:</strong> Head of Events Division</p>
-                            <p class="activity-info"><strong>Date:</strong> Sep 2024 - Mar 2025</p>
-                            <div class="activity-description">
-                                <p>Designing self-development and leadership programs for students in Jakarta.</p>
-                            </div>
-                        </div>
-                        <div class="activity-image-slot">
-                            <img src="images/other_activities/community2.jpg" alt="IYLS">
-                        </div>
-                    </div>
-                    <div class="activity-item">
-                        <div class="activity-text-content">
-                            <h3>Charity Meal "Nasi Jumat Berkah"</h3>
-                            <p class="activity-info"><strong>Role:</strong> Volunteer</p>
-                            <p class="activity-info"><strong>Date:</strong> Jan 2024 - present</p>
-                            <div class="activity-description">
-                                <p>Distributing free meals to people in need on the streets every Friday.</p>
-                            </div>
-                        </div>
-                        <div class="activity-image-slot">
-                            <img src="images/other_activities/community1.jpg" alt="Charity Meal">
-                        </div>
-                    </div>
-                    </article>
-            </div>
-
+            <h2 class="visually-hidden">Mentoring experience</h2>
+            <article class="activity">
+                <figure class="activity-media"><button type="button" data-lightbox><img src="images/other_activities/mentoring5.jpg" alt="Mentoring session at SmartPath" loading="lazy"></button></figure>
+                <div>
+                    <h3>SmartPath</h3>
+                    <p class="activity-meta"><span><strong>Data Analyst Mentor</strong></span><span>Apr 2024 &ndash; Jan 2026</span></p>
+                    <p>Taught and supported mentees through statistics fundamentals, spreadsheets and Excel, SQL, Python, Tableau and machine learning.</p>
+                </div>
+            </article>
+            <article class="activity">
+                <figure class="activity-media"><button type="button" data-lightbox><img src="images/other_activities/mentoring4.jpg" alt="Mentoring session at Genesis Career" loading="lazy"></button></figure>
+                <div>
+                    <h3>Genesis Career</h3>
+                    <p class="activity-meta"><span><strong>Data Analytics Mentor</strong></span><span>May 2025 &ndash; Jul 2025</span></p>
+                    <p>Coached mentees on data career paths and recruitment, essential knowledge and skills, problem solving with real cases, and case interview simulations.</p>
+                </div>
+            </article>
+            <article class="activity">
+                <figure class="activity-media"><button type="button" data-lightbox><img src="images/other_activities/mentoring3.jpg" alt="Mentoring session at Sekolah.mu" loading="lazy"></button></figure>
+                <div>
+                    <h3>Sekolah.mu</h3>
+                    <p class="activity-meta"><span><strong>Data Analyst Mentor</strong></span><span>Feb 2024 &ndash; Dec 2024</span></p>
+                    <p>Taught data analysis fundamentals, spreadsheets, SQL, Python, Tableau and basic machine learning.</p>
+                </div>
+            </article>
+            <article class="activity">
+                <figure class="activity-media"><button type="button" data-lightbox><img src="images/other_activities/mentoring2.jpg" alt="Fresh Graduate Academy class, Digital Talent Scholarship" loading="lazy"></button></figure>
+                <div>
+                    <h3>Fresh Graduate Academy, Digital Talent Scholarship</h3>
+                    <p class="activity-meta"><span><strong>Data Analyst Instructor</strong></span><span>May 2024 &ndash; Jul 2024</span></p>
+                    <p>Taught data analytics fundamentals, spreadsheets, SQL, Python, R and Tableau.</p>
+                </div>
+            </article>
+            <article class="activity">
+                <figure class="activity-media"><button type="button" data-lightbox><img src="images/other_activities/mentoring1.jpg" alt="Bangkit Academy session" loading="lazy"></button></figure>
+                <div>
+                    <h3>Bangkit Academy</h3>
+                    <p class="activity-meta"><span><strong>Machine Learning Instructor &amp; Mentor</strong></span><span>Jul 2023 &ndash; Apr 2024</span></p>
+                    <p class="activity-meta"><span><strong>Machine Learning Facilitator</strong></span><span>Feb 2022 &ndash; Jul 2022</span></p>
+                    <p>Taught Python and GitHub, data analysis, Python IT automation, supervised and unsupervised machine learning, and TensorFlow.</p>
+                </div>
+            </article>
         </section>
-    </main>
 
-    <footer>
-        <p>&copy; <span id="currentYear"></span> Javas Alfreda Belva Yoga Pratama. All Rights Reserved.</p>
-         <p>
-            <a href="https://wa.me/6285878513900" target="_blank">WhatsApp</a> |
-            <a href="mailto:javasalfreda@gmail.com" target="_blank">Email</a> |
-            <a href="https://www.linkedin.com/in/javasalfredabyp/" target="_blank">LinkedIn</a> |
-            <a href="https://www.instagram.com/javasalfreda_byp/" target="_blank">Instagram</a> |
-            <a href="https://github.com/javasalfreda/" target="_blank">GitHub</a>
-        </p>
-    </footer>
-    <script>
-        document.getElementById("currentYear").textContent = new Date().getFullYear();
-    </script>
-    <script>
-        document.addEventListener('DOMContentLoaded', function () {
-            const tabs = document.querySelectorAll('.tab-link');
-            const contents = document.querySelectorAll('.tab-content');
+        <section class="tab-panel" id="speaking" role="tabpanel" aria-labelledby="tab-speaking" hidden>
+            <h2 class="visually-hidden">Speaking</h2>
+            <div class="gallery-strip" aria-label="Speaking photos">
+                <button type="button" data-lightbox><img src="images/other_activities/speaking_highlight_1.jpg" alt="Speaking at an event, photo 1" loading="lazy"></button>
+                <button type="button" data-lightbox><img src="images/other_activities/speaking_highlight_2.jpg" alt="Speaking at an event, photo 2" loading="lazy"></button>
+                <button type="button" data-lightbox><img src="images/other_activities/speaking_highlight_3.jpg" alt="Speaking at an event, photo 3" loading="lazy"></button>
+                <button type="button" data-lightbox><img src="images/other_activities/speaking_highlight_4.jpg" alt="Speaking at an event, photo 4" loading="lazy"></button>
+                <button type="button" data-lightbox><img src="images/other_activities/speaking_highlight_5.jpg" alt="Speaking at an event, photo 5" loading="lazy"></button>
+                <button type="button" data-lightbox><img src="images/other_activities/speaking_highlight_6.jpg" alt="Speaking at an event, photo 6" loading="lazy"></button>
+                <button type="button" data-lightbox><img src="images/other_activities/speaking_highlight_7.jpg" alt="Speaking at an event, photo 7" loading="lazy"></button>
+                <button type="button" data-lightbox><img src="images/other_activities/speaking_highlight_8.jpg" alt="Speaking at an event, photo 8" loading="lazy"></button>
+                <button type="button" data-lightbox><img src="images/other_activities/speaking_highlight_9.jpg" alt="Speaking at an event, photo 9" loading="lazy"></button>
+                <button type="button" data-lightbox><img src="images/other_activities/speaking_highlight_10.jpg" alt="Speaking at an event, photo 10" loading="lazy"></button>
+            </div>
+            <p>I share what I know at events about data and about personal development. Links go to event coverage where it exists.</p>
+            <ul class="talks">
+                <li><a class="talk-title" href="https://selular.id/2023/11/telkomsel-dan-data-science-indonesia-gelar-dsw-2023-hadirkan-30-pembicara/" target="_blank" rel="noopener">Data Science Weekend<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a><span class="talk-org">Data Science Indonesia</span></li>
+                <li><a class="talk-title" href="https://gdg.community.dev/events/details/google-gdg-semarang-presents-datadev-gdg-semarang/" target="_blank" rel="noopener">DataDev GDG Semarang<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a><span class="talk-org">Google Developer Groups Semarang</span></li>
+                <li><a class="talk-title" href="https://unair.ac.id/hima-ekonomi-pembangunan-gelar-webinar-economics-creative/" target="_blank" rel="noopener">Economics Creative Lab<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a><span class="talk-org">HIMA Ekonomi Pembangunan Unair</span></li>
+                <li><a class="talk-title" href="https://bem.farmasi.unej.ac.id/upgrading-asy-syifa-2022/" target="_blank" rel="noopener">Upgrading UKKI Asy-Syifa<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a><span class="talk-org">UKKI Asy-Syifa</span></li>
+                <li><span class="talk-title">Bangkit Talkit</span><span class="talk-org">Bangkit Academy</span></li>
+                <li><span class="talk-title">Dataplus Course</span><span class="talk-org">Datadotjpg</span></li>
+                <li><span class="talk-title">Fasilkom Talk #6</span><span class="talk-org">BEM Fasilkom UPN Veteran Jatim</span></li>
+                <li><span class="talk-title">Talks with Datalks</span><span class="talk-org">BEM UNS</span></li>
+                <li><span class="talk-title">R2R International Internship Unnes</span><span class="talk-org">AIESEC Semarang</span></li>
+                <li><span class="talk-title">Indonesia Youth Leadership School</span><span class="talk-org">KonCreate</span></li>
+                <li><span class="talk-title">KonCreate SkillFest</span><span class="talk-org">KonCreate</span></li>
+                <li><span class="talk-title">KonCreate Speech</span><span class="talk-org">KonCreate</span></li>
+                <li><span class="talk-title">Lead n Share</span><span class="talk-org">Rumah Kepemimpinan</span></li>
+                <li><span class="talk-title">AMT FMIPA UNS</span><span class="talk-org">FMIPA UNS</span></li>
+                <li><span class="talk-title">LKMMD FMIPA UNS</span><span class="talk-org">BEM FMIPA UNS</span></li>
+            </ul>
+        </section>
 
-            tabs.forEach(tab => {
-                tab.addEventListener('click', () => {
-                    // Remove active class from all tabs and contents
-                    tabs.forEach(item => item.classList.remove('active'));
-                    contents.forEach(content => content.classList.remove('active'));
+        <section class="tab-panel" id="community" role="tabpanel" aria-labelledby="tab-community" hidden>
+            <h2 class="visually-hidden">Community involvement</h2>
+            <article class="activity">
+                <figure class="activity-media"><button type="button" data-lightbox><img src="images/other_activities/community6.jpg" alt="MDJ Digital Class participants" loading="lazy"></button></figure>
+                <div>
+                    <h3>MDJ Digital Class</h3>
+                    <p class="activity-meta"><span><strong>Head of Program</strong></span><span>Jul 2025 &ndash; present</span></p>
+                    <p>Designed a digital skills program for Masa Depan Jakarta (MDJ) Baznas scholarship recipients, giving them practical technology skills for the digital era and a habit of continuous learning.</p>
+                </div>
+            </article>
+            <article class="activity">
+                <figure class="activity-media"><button type="button" data-lightbox><img src="images/other_activities/community5.jpg" alt="Kopi Darat DSI meetup" loading="lazy"></button></figure>
+                <div>
+                    <h3>Kopi Darat DSI</h3>
+                    <p class="activity-meta"><span><strong>Project Initiator</strong></span><span>Jun 2025 &ndash; present</span></p>
+                    <p>Started a discussion-based meetup where Data Science Indonesia members network and exchange views on what is happening in the data industry.</p>
+                </div>
+            </article>
+            <article class="activity">
+                <figure class="activity-media"><button type="button" data-lightbox><img src="images/other_activities/community4.jpg" alt="KonCreate Speech session" loading="lazy"></button></figure>
+                <div>
+                    <h3>KonCreate Speech</h3>
+                    <p class="activity-meta"><span><strong>Head of Program</strong></span><span>Jun 2025 &ndash; present</span></p>
+                    <p>Designed a program where KonCreate members present on their expertise, interests or current events.</p>
+                </div>
+            </article>
+            <article class="activity">
+                <figure class="activity-media"><button type="button" data-lightbox><img src="images/other_activities/community3.jpg" alt="Kampung Ramadhan Ar-Raudhah" loading="lazy"></button></figure>
+                <div>
+                    <h3>Kampung Ramadhan Ar-Raudhah</h3>
+                    <p class="activity-meta"><span><strong>Committee Chair</strong></span><span>Mar 2025</span></p>
+                    <p>Led a Ramadhan program of self-development and meaningful activities.</p>
+                </div>
+            </article>
+            <article class="activity">
+                <figure class="activity-media"><button type="button" data-lightbox><img src="images/other_activities/community2.jpg" alt="Indonesia Youth Leadership School" loading="lazy"></button></figure>
+                <div>
+                    <h3>Indonesia Youth Leadership School</h3>
+                    <p class="activity-meta"><span><strong>Head of Events Division</strong></span><span>Sep 2024 &ndash; Mar 2025</span></p>
+                    <p>Designed self-development and leadership programs for students in Jakarta.</p>
+                </div>
+            </article>
+            <article class="activity">
+                <figure class="activity-media"><button type="button" data-lightbox><img src="images/other_activities/community1.jpg" alt="Nasi Jumat Berkah meal distribution" loading="lazy"></button></figure>
+                <div>
+                    <h3>Charity meal &ldquo;Nasi Jumat Berkah&rdquo;</h3>
+                    <p class="activity-meta"><span><strong>Volunteer</strong></span><span>Jan 2024 &ndash; present</span></p>
+                    <p>Distributing free meals to people in need on the streets every Friday.</p>
+                </div>
+            </article>
+        </section>
+    </div>
 
-                    // Add active class to clicked tab and corresponding content
-                    tab.classList.add('active');
-                    const targetContentId = tab.getAttribute('data-tab');
-                    document.getElementById(targetContentId).classList.add('active');
-                });
-            });
-        });
-    </script>
-<script>
-    document.getElementById("currentYear").textContent = new Date().getFullYear();
+    <dialog class="lightbox" id="lightbox" aria-label="Image viewer">
+        <div class="lightbox-bar">
+            <p class="lightbox-caption"></p>
+            <button class="dialog-close" type="button" data-close><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg>Close</button>
+        </div>
+        <img alt="">
+    </dialog>
+</main>
 
-    // JavaScript untuk Burger Menu
-    const burgerMenu = document.getElementById('burgerMenu');
-    const mainNav = document.getElementById('mainNav');
-
-    burgerMenu.addEventListener('click', () => {
-        mainNav.classList.toggle('active'); // Toggle kelas 'active' pada ul
-        burgerMenu.classList.toggle('active'); // Toggle kelas 'active' pada tombol burger untuk animasi 'X'
-
-        // Update ARIA attribute
-        const isExpanded = mainNav.classList.contains('active');
-        burgerMenu.setAttribute('aria-expanded', isExpanded);
-    });
-</script>
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <p>&copy; <span data-year>2026</span> Javas Alfreda Belva Yoga Pratama</p>
+        <ul class="footer-links" aria-label="Elsewhere">
+            <li><a href="mailto:javasalfreda@gmail.com">Email</a></li>
+            <li><a href="https://www.linkedin.com/in/javasalfredabyp/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://github.com/javasalfreda/" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://wa.me/6285878513900" target="_blank" rel="noopener">WhatsApp</a></li>
+            <li><a href="https://www.instagram.com/javasalfreda_byp/" target="_blank" rel="noopener">Instagram</a></li>
+        </ul>
+    </div>
+</footer>
 </body>
 </html>
