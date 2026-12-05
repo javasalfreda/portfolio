@@ -80,9 +80,9 @@
                     <span class="card-media"><img src="images/projects/project8.png" alt="" loading="lazy"></span>
                     <span class="card-body"><span class="card-context">LinkAja</span><span class="card-title">Automated user flagging system</span><span class="card-tags">BigQuery, Airflow, GitLab, Looker</span></span>
                 </button>
-                <button class="card" type="button" data-project="detail-service-monitoring" data-tags="analytics engineering">
-                    <span class="card-media"><img src="images/projects/dashboard8.png" alt="" loading="lazy"></span>
-                    <span class="card-body"><span class="card-context">LinkAja</span><span class="card-title">Service performance monitoring system</span><span class="card-tags">BigQuery, Snowflake, Looker, Redash, Streamlit</span></span>
+                <button class="card" type="button" data-project="detail-project16" data-tags="governance engineering">
+                    <span class="card-media"><img src="images/projects/project16.png" alt="" loading="lazy"></span>
+                    <span class="card-body"><span class="card-context">Personal project</span><span class="card-title">Samarkan: Instant Data Masking</span><span class="card-tags">AI, Data security, data governance, web app</span></span>
                 </button>
                 <button class="card" type="button" data-project="detail-project12" data-tags="analytics engineering">
                     <span class="card-media"><img src="images/projects/project12.png" alt="" loading="lazy"></span>
@@ -324,23 +324,31 @@
             </div>
         </article>
 
-        <article id="detail-service-monitoring">
+        <article id="detail-project16">
             <div class="detail">
-                <p class="detail-context">LinkAja, Senior Product Analytics</p>
-                <h2>Service performance monitoring system</h2>
-                <ul class="chips"><li class="chip chip-soft">BigQuery</li><li class="chip chip-soft">Snowflake</li><li class="chip chip-soft">Looker</li><li class="chip chip-soft">Redash</li><li class="chip chip-soft">Streamlit</li></ul>
+                <p class="detail-context">Personal project</p>
+                <h2>Samarkan: Instant Data Masking</h2>
+                <ul class="chips"><li class="chip chip-soft">JavaScript</li><li class="chip chip-soft">HTML &amp; CSS</li><li class="chip chip-soft">Regex</li><li class="chip chip-soft">node:test</li><li class="chip chip-soft">GitHub Pages</li></ul>
                 <div class="detail-media">
-                    <button type="button" data-lightbox><img src="images/projects/dashboard8.png" alt="Service performance monitoring dashboard in Looker" loading="lazy"></button>
+                    <button type="button" data-lightbox><img src="images/projects/project16.png" alt="Samarkan text mode: the original letter on the left and the masked result on the right, with personal data colour-coded by type" loading="lazy"></button>
+                    <div class="detail-gallery">
+                        <button type="button" data-lightbox><img src="images/projects/project16_detail1.png" alt="Samarkan CSV mode: an action for each column and a preview of the file with fake data" loading="lazy"></button>
+                        <button type="button" data-lightbox><img src="images/projects/project16_detail2.png" alt="Samarkan label mode: personal data replaced with numbered labels such as [NAMA_1] and [TELEPON_1]" loading="lazy"></button>
+                    </div>
                 </div>
                 <div class="detail-text">
                     <h3>Overview</h3>
-                    <p>Dashboards that track the performance of LinkAja services in real time, built on data warehouses and datamarts in BigQuery and Snowflake.</p>
+                    <p>A web tool that finds and masks Indonesian personal data, such as NIK, phone numbers, bank accounts and addresses, in free text and CSV files before they are shared. Everything runs in the browser with no AI and no server, so the data never leaves the user's computer.</p>
                     <h3>What I did</h3>
                     <ul>
-                        <li>Assessed services before their data went into BigQuery, to make sure it was available and complete.</li>
-                        <li>Designed the warehouses and datamarts behind the monitoring.</li>
-                        <li>Built interactive monitoring dashboards in Looker, Redash and Streamlit.</li>
+                        <li>Built a rule-based detection engine for 10 types of Indonesian personal data, including NIK validation against region codes and birth dates, Luhn checks for card numbers, and keyword context for bank accounts and passports.</li>
+                        <li>Designed three masking modes: partial masking (<code>0812-****-*890</code>), numbered labels that keep the same person consistent across a document, and fake data that cannot belong to a real person.</li>
+                        <li>Added CSV support that classifies each column from its header and contents, with masking, scanning or removal per column.</li>
+                        <li>Enforced privacy with a Content Security Policy that blocks every network request, self-hosted fonts and no third-party libraries.</li>
+                        <li>Measured accuracy on a labelled corpus: 100% precision and recall on 47 test sentences, plus a separate set of hard cases (no false positives, 18% recall) that shows where rules stop and a language model would be needed.</li>
+                        <li>Wrote 15 unit tests and deployed it as a static site on GitHub Pages.</li>
                     </ul>
+                    <p><a href="https://javasalfreda.github.io/samarkan/">Live demo</a> | <a href="https://github.com/javasalfreda/samarkan">Source code</a></p>
                 </div>
             </div>
         </article>
@@ -443,7 +451,6 @@
                     <div class="detail-gallery">
                         <button type="button" data-lightbox><img src="images/projects/project10_detail1.png" alt="DBGemmy, detail 1" loading="lazy"></button>
                         <button type="button" data-lightbox><img src="images/projects/project10_detail2.png" alt="DBGemmy, detail 2" loading="lazy"></button>
-                        <button type="button" data-lightbox><img src="images/projects/project10_detail3.png" alt="DBGemmy, detail 3" loading="lazy"></button>
                     </div>
                 </div>
                 <div class="detail-text">
